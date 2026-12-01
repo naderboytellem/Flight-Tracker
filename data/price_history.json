@@ -1,70 +1,6 @@
 {
   "alerts": [
     {
-      "link": "https://www.aviasales.com/search/BNA1902LAX1?t=F918030492601803121080001317BNADENLAX_9336ef7eae15aace90b9e38cfdb7e0cc_10877&search_date=19112026&expected_price_uuid=01a1f160-bd6b-8040-ad92-58af64d6d2dc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=W19d-T3OWZCIU1X3O5hjgg&expected_price_source=share&expected_price_currency=usd&expected_price=132",
-      "price": 132.0,
-      "reason": "at/under your $150 anywhere target",
-      "subject": "BNA-LAX",
-      "ts": "2026-11-23T19:08:44.003695+00:00",
-      "type": "anywhere"
-    },
-    {
-      "link": "https://www.aviasales.com/search/BNA0712MIA1?t=WN17966619001796674200000145BNAMIA_2b9ac4d15f90ca2bfa642b8b8f4f24cc_6361&search_date=16112026&expected_price_uuid=01a1e5c6-f1f4-8040-2eb8-71dc115eec98&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xnlswEXirCVJc1nmnvr6Eg&expected_price_source=share&expected_price_currency=usd&expected_price=77",
-      "price": 77.0,
-      "reason": "at/under your $150 anywhere target",
-      "subject": "BNA-MIA",
-      "ts": "2026-11-23T19:08:44.738898+00:00",
-      "type": "anywhere"
-    },
-    {
-      "link": "https://www.aviasales.com/search/BNA0112ATL1?t=F917961364201796202780001046BNAMCOATL_d9765d400df06238ba9da37ad9c60107_6813&search_date=21112026&expected_price_uuid=01a1fde1-3bb9-8031-2e9a-830208aa69cf&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=komObZPOBce0Psye7JssWg&expected_price_source=share&expected_price_currency=usd&expected_price=83",
-      "price": 83.0,
-      "reason": "at/under your $150 anywhere target",
-      "subject": "BNA-ATL",
-      "ts": "2026-11-23T19:08:45.440787+00:00",
-      "type": "anywhere"
-    },
-    {
-      "link": "https://www.aviasales.com/search/BNA0312SJU1?t=B617963213401796349540000350BNAFLLSJU_9eed34876f48197105655fb25f59b5f6_8638&search_date=22112026&expected_price_uuid=01a205a1-8d1f-8030-ac5c-61a5b7467491&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=krMt10-o-lK4EGLgDZo9pA&expected_price_source=share&expected_price_currency=usd&expected_price=106",
-      "price": 106.0,
-      "reason": "at/under your $150 anywhere target",
-      "subject": "BNA-SJU",
-      "ts": "2026-11-23T19:08:46.106419+00:00",
-      "type": "anywhere"
-    },
-    {
-      "link": "https://www.aviasales.com/search/LAX2511BNA27111?t=F917956442401795692300000681LAXMCOBNA17958006001795864800001190BNALASLAX_608356ecd9f86b61bb78d5f7cfce3829_21128&search_date=21112026&expected_price_uuid=01a1ff97-8ca6-8040-625f-47db3ee0be17&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ITnJUAAuMSMqFLmLadLW1w&expected_price_source=share&expected_price_currency=usd&expected_price=257",
-      "price": 257.0,
-      "reason": "well below the recent average ($329.47)",
-      "subject": "LAX-BNA",
-      "ts": "2026-11-24T07:25:47.671646+00:00",
-      "type": "route"
-    },
-    {
-      "link": "https://www.aviasales.com/search/BNA0212WAS1?t=F917962228201796327280001681BNAMCOIAD_9a61eb1df0f2c127a2c6921b2f822695_7096&search_date=22112026&expected_price_uuid=01a2051e-cc6f-8031-2017-949757a23a3b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=lMvm5XetUBaL8PAAvfTN4g&expected_price_source=share&expected_price_currency=usd&expected_price=87",
-      "price": 87.0,
-      "reason": "at/under your $150 anywhere target",
-      "subject": "BNA-WAS",
-      "ts": "2026-11-24T07:25:48.989234+00:00",
-      "type": "anywhere"
-    },
-    {
-      "link": "https://www.aviasales.com/search/BNA3011CLT1?t=AA17960291401796038080000089BNACLT_d276a85b168a1a6b4237a7bdecd499a2_10801&search_date=20112026&expected_price_uuid=01a1f988-fc92-8030-a46e-11b6fa67edbc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WYLbgKwvS3LqoaJ2tj9kgA&expected_price_source=share&expected_price_currency=usd&expected_price=132",
-      "price": 132.0,
-      "reason": "at/under your $150 anywhere target",
-      "subject": "BNA-CLT",
-      "ts": "2026-11-24T07:25:50.149737+00:00",
-      "type": "anywhere"
-    },
-    {
-      "link": "https://www.aviasales.com/search/BNA0112DTT1?t=F917961364201796220300001338BNAMCODTW_f797da260242f49788ef3d64936aa739_7141&search_date=21112026&expected_price_uuid=01a1ff45-9b82-8030-e356-6225101637d6&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KAiEsoNf1E5ZtkTai-TbNw&expected_price_source=share&expected_price_currency=usd&expected_price=87",
-      "price": 87.0,
-      "reason": "at/under your $150 anywhere target",
-      "subject": "BNA-DTT",
-      "ts": "2026-11-24T07:25:51.598519+00:00",
-      "type": "anywhere"
-    },
-    {
       "link": "https://www.aviasales.com/search/BNA1902ONT1?t=F918030492601803081900000664BNADENONT_a2765520ca6aa793566dc342629627a3_12357&search_date=19112026&expected_price_uuid=01a1f160-bd6b-8040-ad92-58af64d6d2dc&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IBuEupXCYSFreStnJyByjA&expected_price_source=share&expected_price_currency=usd&expected_price=150",
       "price": 150.0,
       "reason": "at/under your $150 anywhere target",
@@ -1599,6 +1535,70 @@
       "subject": "LAX-DFW",
       "ts": "2026-12-01T01:52:04.332472+00:00",
       "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/BNA0202NYC1?t=F918015723001801603740000464BNAMCOEWR_d7f64961837f8017c93db8886e564e1a_8989&search_date=25112026&expected_price_uuid=01a213d2-b4ce-8040-a91e-3cc3aa69f43d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aW35J4V3hTNo6stX9n3jiw&expected_price_source=share&expected_price_currency=usd&expected_price=109",
+      "price": 109.0,
+      "reason": "at/under your $150 anywhere target",
+      "subject": "BNA-NYC",
+      "ts": "2026-12-01T08:32:17.525791+00:00",
+      "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/BNA0102ORL1?t=G418014958001801506120000112BNASFB_d429992129522a2d188131067ae6991d_2142&search_date=30112026&expected_price_uuid=01a22cec-efb2-8030-67b1-e2e37db870b0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VYKVHlxdpmM8k-VVZ_7eIA&expected_price_source=share&expected_price_currency=usd&expected_price=26",
+      "price": 26.0,
+      "reason": "at/under your $150 anywhere target",
+      "subject": "BNA-ORL",
+      "ts": "2026-12-01T08:32:18.858624+00:00",
+      "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/BNA0812CLT1?t=F917967418201796773740000472BNAMCOCLT_e857df5dedca4318524e2a7273ea7351_10267&search_date=28112026&expected_price_uuid=01a21fd4-3b29-8031-2682-f2b78e0bf37f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Rcmeg5zPPEbWwP0OJUfYcA&expected_price_source=share&expected_price_currency=usd&expected_price=125",
+      "price": 125.0,
+      "reason": "at/under your $150 anywhere target",
+      "subject": "BNA-CLT",
+      "ts": "2026-12-01T08:32:20.295769+00:00",
+      "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/BNA0612BWI1?t=F917965886401796635260000717BNAMCOBWI_cc5e6121ec7ed96ea64c5b1bf70a419e_10364&search_date=26112026&expected_price_uuid=01a21579-c31f-8031-65e7-f7a04cd44c1b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rEqmYVisMtIzHE0zuE49Vg&expected_price_source=share&expected_price_currency=usd&expected_price=126",
+      "price": 126.0,
+      "reason": "at/under your $150 anywhere target",
+      "subject": "BNA-BWI",
+      "ts": "2026-12-01T08:32:21.720445+00:00",
+      "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/LAX0312SFO1?t=F917962812001796301360000336LAXLASSFO_96b1457e5b12cbb589c2fea5bf997317_12097&search_date=30112026&expected_price_uuid=01a22bd9-744c-8040-6075-25a470cb7905&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7KpgQqw5Y-_-l-jT387K7A&expected_price_source=share&expected_price_currency=usd&expected_price=146",
+      "price": 146.0,
+      "reason": "at/under your $150 anywhere target",
+      "subject": "LAX-SFO",
+      "ts": "2026-12-01T08:32:22.902226+00:00",
+      "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/LAX1801SEA1?t=WN18002634001800286800000390LAXSMFSEA_60e37414a9531869cca6d1298c7ac456_10620&search_date=26112026&expected_price_uuid=01a217ba-3fff-8040-ee64-af3ee9924d3d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7tO00FEDyRXD0kGKxhUcMQ&expected_price_source=share&expected_price_currency=usd&expected_price=129",
+      "price": 129.0,
+      "reason": "at/under your $150 anywhere target",
+      "subject": "LAX-SEA",
+      "ts": "2026-12-01T08:32:24.928694+00:00",
+      "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/LAX1801HOU1?t=F918002850001800304920000212LAXIAH_2cc11e12414475672fb29abd54ad42eb_7638&search_date=28112026&expected_price_uuid=01a21f9f-e2ec-8040-a4a0-0044133cf915&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9T0WnIIPwbrPloWGDWTKzg&expected_price_source=share&expected_price_currency=usd&expected_price=93",
+      "price": 93.0,
+      "reason": "at/under your $150 anywhere target",
+      "subject": "LAX-HOU",
+      "ts": "2026-12-01T08:32:26.348512+00:00",
+      "type": "anywhere"
+    },
+    {
+      "link": "https://www.aviasales.com/search/LAX1901BKK1?t=CX18003987001800546900001570LAXHKGBKK_a6f334ff9183b6f02d2c1247f2922e36_20494&search_date=30112026&expected_price_uuid=01a22e4b-583c-8040-2beb-4227fb180a61&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=WHBut77KUAcsO7bkyWNumg&expected_price_source=share&expected_price_currency=usd&expected_price=249",
+      "price": 249.0,
+      "reason": "a new low vs. the $293.0 previously seen",
+      "subject": "LAX-BKK",
+      "ts": "2026-12-01T08:32:27.784051+00:00",
+      "type": "anywhere"
     }
   ],
   "anywhere": {
@@ -2463,7 +2463,7 @@
         ]
       },
       "ATL": {
-        "avg_seen": 90.51,
+        "avg_seen": 91.09,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-10T20:24:00-06:00",
         "last_flightNumber": "3560",
@@ -2857,6 +2857,15 @@
             "price": 116.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:58.410728+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-10T20:24:00-06:00",
+            "flightNumber": "3560",
+            "link": "https://www.aviasales.com/search/BNA1012ATL1?t=F917969342401796980440000710BNAMCOATL_eb945ebd05b3b268f830567e502f885b_9553&search_date=30112026&expected_price_uuid=01a22e7b-9e02-8030-2759-205a1f1310a7&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bBA04v8614exWWCxUFgFbg&expected_price_source=share&expected_price_currency=usd&expected_price=116",
+            "price": 116.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295825+00:00"
           }
         ]
       },
@@ -2940,6 +2949,15 @@
             "price": 187.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649531+00:00"
+          },
+          {
+            "airline": "JetBlue",
+            "departureDate": "2027-06-25T14:27:00-05:00",
+            "flightNumber": "2582",
+            "link": "https://www.aviasales.com/search/BNA2506BDL1?t=B618139336201813967940000512BNAFLLBDL_74e4f79f14f752e41cf38f9096256f74_15277&search_date=29112026&expected_price_uuid=01a224e8-8169-8040-2baf-55223d2b8b93&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sl1uASRxwj1GcvlYu_utwg&expected_price_source=share&expected_price_currency=usd&expected_price=187",
+            "price": 187.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295883+00:00"
           }
         ]
       },
@@ -3207,7 +3225,7 @@
         ]
       },
       "BOS": {
-        "avg_seen": 183.98,
+        "avg_seen": 183.57,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-10T20:24:00-06:00",
         "last_flightNumber": "3560",
@@ -3215,15 +3233,6 @@
         "last_price": 126.0,
         "min_seen": 126.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-12-13T20:24:00-06:00",
-            "flightNumber": "3560",
-            "link": "https://www.aviasales.com/search/BNA1312BOS1?t=F917971934401797243180000769BNAMCOBOS_80a0e0fda62eaacda640d09ae03ff3f7_12397&search_date=13112026&expected_price_uuid=01a1d566-b5d6-8031-2eda-24d4dd69183c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j3fGT-5Pe03fqPZYnOzrbw&expected_price_source=share&expected_price_currency=usd&expected_price=151",
-            "price": 151.0,
-            "returnDate": null,
-            "ts": "2026-11-15T12:58:06.922987+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-12-13T20:24:00-06:00",
@@ -3754,11 +3763,20 @@
             "price": 126.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:55.975816+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-10T20:24:00-06:00",
+            "flightNumber": "3560",
+            "link": "https://www.aviasales.com/search/BNA1012BOS1?t=F917969342401796983980000769BNAMCOBOS_5ccead7efcd99ec06b78f577b30798b8_10377&search_date=30112026&expected_price_uuid=01a22e91-861c-8030-6c50-eb5ff4a7cb11&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j3fGT-5Pe03fqPZYnOzrbw&expected_price_source=share&expected_price_currency=usd&expected_price=126",
+            "price": 126.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858741+00:00"
           }
         ]
       },
       "BWI": {
-        "avg_seen": 95.57,
+        "avg_seen": 96.55,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-06T20:24:00-06:00",
         "last_flightNumber": "3560",
@@ -4035,6 +4053,15 @@
             "price": 126.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649721+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-06T20:24:00-06:00",
+            "flightNumber": "3560",
+            "link": "https://www.aviasales.com/search/BNA0612BWI1?t=F917965886401796635260000717BNAMCOBWI_cc5e6121ec7ed96ea64c5b1bf70a419e_10364&search_date=26112026&expected_price_uuid=01a21579-c31f-8031-65e7-f7a04cd44c1b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rEqmYVisMtIzHE0zuE49Vg&expected_price_source=share&expected_price_currency=usd&expected_price=126",
+            "price": 126.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.296015+00:00"
           }
         ]
       },
@@ -4311,7 +4338,7 @@
         ]
       },
       "CHI": {
-        "avg_seen": 92.67,
+        "avg_seen": 92.47,
         "last_airline": "LF",
         "last_departureDate": "2026-12-13T08:00:00-06:00",
         "last_flightNumber": "3043",
@@ -4319,15 +4346,6 @@
         "last_price": 110.0,
         "min_seen": 83.0,
         "samples": [
-          {
-            "airline": "American Airlines",
-            "departureDate": "2026-11-21T15:48:00-06:00",
-            "flightNumber": "2107",
-            "link": "https://www.aviasales.com/search/BNA2111CHI1?t=AA17952760801795283340000121BNAORD_fa984596467843f5db087097a8b8aa30_10151&search_date=11112026&expected_price_uuid=01a1c8c8-cf69-8030-221e-fd746fa9ba3e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FBgyThhxcfmI61WL3uME8w&expected_price_source=share&expected_price_currency=usd&expected_price=122",
-            "price": 122.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307453+00:00"
-          },
           {
             "airline": "American Airlines",
             "departureDate": "2026-11-21T15:48:00-06:00",
@@ -4858,6 +4876,15 @@
             "price": 110.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:54.675982+00:00"
+          },
+          {
+            "airline": "LF",
+            "departureDate": "2026-12-13T08:00:00-06:00",
+            "flightNumber": "3043",
+            "link": "https://www.aviasales.com/search/BNA1312CHI1?t=LF17971488001797162000000220BNAUINORD_737cce99edfdd043f75b4d3cb8f3e6ac_8983&search_date=29112026&expected_price_uuid=01a22599-e4d3-8040-a62d-3141b9ab0c8d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DLXJj0H1CC6veKgP5UM_Qw&expected_price_source=share&expected_price_currency=usd&expected_price=110",
+            "price": 110.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:17.525855+00:00"
           }
         ]
       },
@@ -5082,7 +5109,7 @@
         ]
       },
       "CLT": {
-        "avg_seen": 127.68,
+        "avg_seen": 127.7,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-08T14:57:00-06:00",
         "last_flightNumber": "2586",
@@ -5090,15 +5117,6 @@
         "last_price": 125.0,
         "min_seen": 90.0,
         "samples": [
-          {
-            "airline": "American Airlines",
-            "departureDate": "2026-11-22T05:15:00-06:00",
-            "flightNumber": "1794",
-            "link": "https://www.aviasales.com/search/BNA2211CLT1?t=AA17953245001795333740000094BNACLT_69009a926e529f9c655edef0e334520f_10286&search_date=12112026&expected_price_uuid=01a1d0bf-bda7-8030-ab59-af6c0003930d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zXtBSHQTnsqJwv5TjugTYQ&expected_price_source=share&expected_price_currency=usd&expected_price=124",
-            "price": 124.0,
-            "returnDate": null,
-            "ts": "2026-11-16T01:30:13.963419+00:00"
-          },
           {
             "airline": "American Airlines",
             "departureDate": "2026-11-22T05:15:00-06:00",
@@ -5629,6 +5647,15 @@
             "price": 125.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:58.410674+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-08T14:57:00-06:00",
+            "flightNumber": "2586",
+            "link": "https://www.aviasales.com/search/BNA0812CLT1?t=F917967418201796773740000472BNAMCOCLT_e857df5dedca4318524e2a7273ea7351_10267&search_date=28112026&expected_price_uuid=01a21fd4-3b29-8031-2682-f2b78e0bf37f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Rcmeg5zPPEbWwP0OJUfYcA&expected_price_source=share&expected_price_currency=usd&expected_price=125",
+            "price": 125.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858787+00:00"
           }
         ]
       },
@@ -6148,7 +6175,7 @@
         ]
       },
       "DEN": {
-        "avg_seen": 167.68,
+        "avg_seen": 168.73,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-10T14:57:00-06:00",
         "last_flightNumber": "2586",
@@ -6156,15 +6183,6 @@
         "last_price": 186.0,
         "min_seen": 85.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-12-01T14:47:00-06:00",
-            "flightNumber": "2586",
-            "link": "https://www.aviasales.com/search/BNA0112DEN1?t=F917961364201796160600000463BNAMCODEN_e5e9e445901691c927f8b19f6f16d1cd_10173&search_date=13112026&expected_price_uuid=01a1d617-53f3-8040-a72b-a79809a6386b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tfvmBrsMz3Auhtdk6o9qng&expected_price_source=share&expected_price_currency=usd&expected_price=123",
-            "price": 123.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307517+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-12-01T14:47:00-06:00",
@@ -6695,11 +6713,20 @@
             "price": 186.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:54.675943+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-10T14:57:00-06:00",
+            "flightNumber": "2586",
+            "link": "https://www.aviasales.com/search/BNA1012DEN1?t=F917969146201796938200000453BNAMCODEN_76c2a6f75764d1126890d2050585e2fe_15317&search_date=30112026&expected_price_uuid=01a22df0-cda9-8031-2d61-144c16af1643&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cnrlb0ZbjRiUvHikhLbBiw&expected_price_source=share&expected_price_currency=usd&expected_price=186",
+            "price": 186.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:17.525824+00:00"
           }
         ]
       },
       "DFW": {
-        "avg_seen": 97.98,
+        "avg_seen": 98.08,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-15T14:57:00-06:00",
         "last_flightNumber": "2586",
@@ -6707,15 +6734,6 @@
         "last_price": 115.0,
         "min_seen": 78.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-11-21T13:35:00-06:00",
-            "flightNumber": "1401",
-            "link": "https://www.aviasales.com/search/BNA2111DFW1?t=F917952681001795307040000649BNADENDFW_02c124129b1ac497ab0682d4c61a1961_8971&search_date=16112026&expected_price_uuid=01a1e2fb-ad67-8040-27eb-4580e5918b4c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ws2-lmWZ3Elmdzm4aOIlGg&expected_price_source=share&expected_price_currency=usd&expected_price=109",
-            "price": 109.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307468+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-11-21T13:35:00-06:00",
@@ -7246,11 +7264,20 @@
             "price": 115.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649676+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-15T14:57:00-06:00",
+            "flightNumber": "2586",
+            "link": "https://www.aviasales.com/search/BNA1512DFW1?t=F917973466201797379740000552BNAMCODFW_22ff6bfbaf621dfb4af60888e7c1f162_9469&search_date=30112026&expected_price_uuid=01a22b7a-bc5e-8030-2850-d2f307e3ad5d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ntuhJJ8CPwC3S_HeAk0BtQ&expected_price_source=share&expected_price_currency=usd&expected_price=115",
+            "price": 115.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295989+00:00"
           }
         ]
       },
       "DTT": {
-        "avg_seen": 130.56,
+        "avg_seen": 130.73,
         "last_airline": "JetBlue",
         "last_departureDate": "2027-03-16T07:50:00-05:00",
         "last_flightNumber": "2482",
@@ -7779,6 +7806,15 @@
             "price": 141.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:58.410746+00:00"
+          },
+          {
+            "airline": "JetBlue",
+            "departureDate": "2027-03-16T07:50:00-05:00",
+            "flightNumber": "2482",
+            "link": "https://www.aviasales.com/search/BNA1603DTT1?t=F918051834001805224920000632BNAFLLDTW_563b451f2db181f703b45ce4ab414a70_11599&search_date=30112026&expected_price_uuid=01a229f3-121d-8040-2bf9-86143822bb09&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ue7xgrcG34uxk_3_XLMEhw&expected_price_source=share&expected_price_currency=usd&expected_price=141",
+            "price": 141.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295869+00:00"
           }
         ]
       },
@@ -7835,6 +7871,15 @@
             "price": 574.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:58.410698+00:00"
+          },
+          {
+            "airline": "FI",
+            "departureDate": "2026-12-09T17:30:00-06:00",
+            "flightNumber": "824",
+            "link": "https://www.aviasales.com/search/BNA0912EBL1?t=FI17968374001796958900001485BNAKEFMUCSAWEBL_9ed0910fe615733923c5cf8e10e40f32_47272&search_date=30112026&expected_price_uuid=01a22a04-a3fe-8040-a6af-92ce6a676f06&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=I_Bwj3HfWEZJutDSVdEcrQ&expected_price_source=share&expected_price_currency=usd&expected_price=574",
+            "price": 574.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295801+00:00"
           }
         ]
       },
@@ -7864,6 +7909,15 @@
             "price": 366.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649574+00:00"
+          },
+          {
+            "airline": "American Airlines",
+            "departureDate": "2026-12-10T19:11:00-06:00",
+            "flightNumber": "5601",
+            "link": "https://www.aviasales.com/search/BNA1012ECP1?t=AA17969298601796946720000281BNACLTECP_436eb90c9ebd638d2f03f71b8919de5a_30139&search_date=30112026&expected_price_uuid=01a22d99-d3cc-8030-2543-c8455c91c38d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=t5JVCNqJvRZ0bSAaq6235g&expected_price_source=share&expected_price_currency=usd&expected_price=366",
+            "price": 366.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295904+00:00"
           }
         ]
       },
@@ -8988,6 +9042,15 @@
             "price": 70.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649663+00:00"
+          },
+          {
+            "airline": "Allegiant Air",
+            "departureDate": "2026-12-18T12:44:00-06:00",
+            "flightNumber": "312",
+            "link": "https://www.aviasales.com/search/BNA1812FSD1?t=G417975978401797606000000136BNAFSD_dd1404f725ac5e350f967b0cd999611d_5719&search_date=28112026&expected_price_uuid=01a2232a-ed0e-8040-a05e-a4f3d0069d9d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WHnQ_ocGIEl1iyYi1bzsDg&expected_price_source=share&expected_price_currency=usd&expected_price=70",
+            "price": 70.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295979+00:00"
           }
         ]
       },
@@ -9161,11 +9224,20 @@
             "price": 324.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649640+00:00"
+          },
+          {
+            "airline": "American Airlines",
+            "departureDate": "2026-12-06T08:30:00-06:00",
+            "flightNumber": "1103",
+            "link": "https://www.aviasales.com/search/BNA0612GUA1?t=AA17965458001796597940000869BNADFWGUA_ff57ab5bd5836d5ac09a39edbe4a3306_26616&search_date=26112026&expected_price_uuid=01a218d3-bbc5-8031-2168-753e251e1d66&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MLG2CZs-6H4ROArikIAi2A&expected_price_source=share&expected_price_currency=usd&expected_price=324",
+            "price": 324.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295959+00:00"
           }
         ]
       },
       "HKT": {
-        "avg_seen": 621.96,
+        "avg_seen": 622.45,
         "last_airline": "YX",
         "last_departureDate": "2026-12-02T15:50:00-06:00",
         "last_flightNumber": "2251",
@@ -9685,6 +9757,15 @@
             "price": 650.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649651+00:00"
+          },
+          {
+            "airline": "YX",
+            "departureDate": "2026-12-02T15:50:00-06:00",
+            "flightNumber": "2251",
+            "link": "https://www.aviasales.com/search/BNA0212HKT1?t=EY17962266001796383800001840BNAJFKAUHHKT_b44777508eaea773732385abff614c20_53540&search_date=30112026&expected_price_uuid=01a22eb7-9522-8030-add8-0f20e55d96b2&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=5QAkUJxyQWRjtlYJ8bPqwg&expected_price_source=share&expected_price_currency=usd&expected_price=650",
+            "price": 650.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295968+00:00"
           }
         ]
       },
@@ -10496,12 +10577,12 @@
         ]
       },
       "JAX": {
-        "avg_seen": 164.0,
-        "last_airline": "JetBlue",
-        "last_departureDate": "2026-12-01T14:42:00-06:00",
-        "last_flightNumber": "2582",
-        "last_link": "https://www.aviasales.com/search/BNA0112JAX1?t=B617961361201796200500001013BNAFLLJAX_1b0b3935d08139c20320e57ef4cbfa54_13461&search_date=21112026&expected_price_uuid=01a20024-68dd-8030-2983-518775909f11&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4IJTdu3LljaQgbQVta0Axg&expected_price_source=share&expected_price_currency=usd&expected_price=164",
-        "last_price": 164.0,
+        "avg_seen": 165.66,
+        "last_airline": "Frontier Airlines",
+        "last_departureDate": "2026-12-11T20:24:00-06:00",
+        "last_flightNumber": "3560",
+        "last_link": "https://www.aviasales.com/search/BNA1112JAX1?t=F917970206401797150960002112BNAMCOSJUJAX_2266418cc1789da05351a7eba6acc8a0_17460&search_date=01122026&expected_price_uuid=01a23055-da67-8030-2af6-1c2697db7f65&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jxSJ85jIjkENfXaEouNrXg&expected_price_source=share&expected_price_currency=usd&expected_price=212",
+        "last_price": 212.0,
         "min_seen": 164.0,
         "samples": [
           {
@@ -10755,6 +10836,15 @@
             "price": 164.0,
             "returnDate": null,
             "ts": "2026-11-28T18:58:25.215856+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-11T20:24:00-06:00",
+            "flightNumber": "3560",
+            "link": "https://www.aviasales.com/search/BNA1112JAX1?t=F917970206401797150960002112BNAMCOSJUJAX_2266418cc1789da05351a7eba6acc8a0_17460&search_date=01122026&expected_price_uuid=01a23055-da67-8030-2af6-1c2697db7f65&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jxSJ85jIjkENfXaEouNrXg&expected_price_source=share&expected_price_currency=usd&expected_price=212",
+            "price": 212.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295949+00:00"
           }
         ]
       },
@@ -10851,7 +10941,7 @@
         ]
       },
       "LAS": {
-        "avg_seen": 163.8,
+        "avg_seen": 164.07,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-09T13:19:00-06:00",
         "last_flightNumber": "1401",
@@ -10859,12 +10949,6 @@
         "last_price": 121.0,
         "min_seen": 105.0,
         "samples": [
-          {
-            "departureDate": "2026-12-07T13:42:00-06:00",
-            "price": 105.0,
-            "returnDate": null,
-            "ts": "2026-11-13T16:59:49.523041+00:00"
-          },
           {
             "airline": "Allegiant Air",
             "departureDate": "2026-12-07T13:42:00-06:00",
@@ -11395,11 +11479,20 @@
             "price": 121.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649705+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-09T13:19:00-06:00",
+            "flightNumber": "1401",
+            "link": "https://www.aviasales.com/search/BNA0912LAS1?t=F917968223401796839500000406BNADENLAS_7095d75b8e770fbe05472b426f74ac83_9941&search_date=24112026&expected_price_uuid=01a20d46-3b64-8030-a468-07c8e3a3855c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-KZZJJ1NA_RPv_COGJtp4A&expected_price_source=share&expected_price_currency=usd&expected_price=121",
+            "price": 121.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.296002+00:00"
           }
         ]
       },
       "LAX": {
-        "avg_seen": 159.88,
+        "avg_seen": 159.53,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-08T13:19:00-06:00",
         "last_flightNumber": "1401",
@@ -11407,15 +11500,6 @@
         "last_price": 138.0,
         "min_seen": 132.0,
         "samples": [
-          {
-            "airline": "Allegiant Air",
-            "departureDate": "2026-12-07T13:42:00-06:00",
-            "flightNumber": "1597",
-            "link": "https://www.aviasales.com/search/BNA0712LAX1?t=G417966509201796718420001245BNAPVUPHXLAX_0263af5d9177c1e42e0f6be1facd83e3_13230&search_date=11112026&expected_price_uuid=01a1c8cc-b589-8040-6969-b40f722948c1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FWZ53H2iU7w-93_Bh2Xz3Q&expected_price_source=share&expected_price_currency=usd&expected_price=159",
-            "price": 159.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307527+00:00"
-          },
           {
             "airline": "Allegiant Air",
             "departureDate": "2026-12-07T13:42:00-06:00",
@@ -11946,6 +12030,15 @@
             "price": 138.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:55.975797+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-08T13:19:00-06:00",
+            "flightNumber": "1401",
+            "link": "https://www.aviasales.com/search/BNA0812LAX1?t=F917967359401796815860001452BNADENLAX_921fc09d64b91415adf81e7a28d81fd8_11334&search_date=28112026&expected_price_uuid=01a22017-75c0-8031-6400-2f0f21808893&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=omf0PZydU9Uor88aTUSIiw&expected_price_source=share&expected_price_currency=usd&expected_price=138",
+            "price": 138.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858725+00:00"
           }
         ]
       },
@@ -12539,7 +12632,7 @@
         ]
       },
       "MOW": {
-        "avg_seen": 716.08,
+        "avg_seen": 713.08,
         "last_airline": "FI",
         "last_departureDate": "2026-12-07T17:30:00-06:00",
         "last_flightNumber": "824",
@@ -12978,11 +13071,20 @@
             "price": 569.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:58.410637+00:00"
+          },
+          {
+            "airline": "FI",
+            "departureDate": "2026-12-07T17:30:00-06:00",
+            "flightNumber": "824",
+            "link": "https://www.aviasales.com/search/BNA0712MOW1?t=FI17966646001796852700002595BNAKEFMUCSAWISTVKO_bea337dd69139ddc3f5a9213e92542c6_46834&search_date=30112026&expected_price_uuid=01a22dc2-70d7-8030-6f07-386752997079&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NJnNWnCVKIGDeGvWc-i0Vg&expected_price_source=share&expected_price_currency=usd&expected_price=569",
+            "price": 569.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858773+00:00"
           }
         ]
       },
       "MSP": {
-        "avg_seen": 212.14,
+        "avg_seen": 209.64,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-08T13:19:00-06:00",
         "last_flightNumber": "1401",
@@ -13430,11 +13532,20 @@
             "price": 87.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649584+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-08T13:19:00-06:00",
+            "flightNumber": "1401",
+            "link": "https://www.aviasales.com/search/BNA0812MSP1?t=F917967359401796775780000664BNADENMSP_b2a443ce7922d4d59473d65f836de96c_7138&search_date=25112026&expected_price_uuid=01a21013-814f-8040-61ea-5d0d27dcfce5&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CMBVcTyU9TPmKDGSHwEesw&expected_price_source=share&expected_price_currency=usd&expected_price=87",
+            "price": 87.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295911+00:00"
           }
         ]
       },
       "NYC": {
-        "avg_seen": 155.6,
+        "avg_seen": 155.23,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-02-02T12:45:00-06:00",
         "last_flightNumber": "2586",
@@ -13442,15 +13553,6 @@
         "last_price": 109.0,
         "min_seen": 109.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-12-10T14:57:00-06:00",
-            "flightNumber": "2586",
-            "link": "https://www.aviasales.com/search/BNA1012NYC1?t=F917969146201796938140000332BNAMCOEWR_eb4814dc0bbcd7cbcc2a5cfcb201f944_10896&search_date=10112026&expected_price_uuid=01a1c74f-1734-8040-2369-5eb2c197db77&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B1XbdRTQk2OB5pfAJm2kOQ&expected_price_source=share&expected_price_currency=usd&expected_price=131",
-            "price": 131.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307373+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-12-10T14:57:00-06:00",
@@ -13981,11 +14083,20 @@
             "price": 109.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:54.675867+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-02-02T12:45:00-06:00",
+            "flightNumber": "2586",
+            "link": "https://www.aviasales.com/search/BNA0202NYC1?t=F918015723001801603740000464BNAMCOEWR_d7f64961837f8017c93db8886e564e1a_8989&search_date=25112026&expected_price_uuid=01a213d2-b4ce-8040-a91e-3cc3aa69f43d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=aW35J4V3hTNo6stX9n3jiw&expected_price_source=share&expected_price_currency=usd&expected_price=109",
+            "price": 109.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:15.997927+00:00"
           }
         ]
       },
       "ONT": {
-        "avg_seen": 185.78,
+        "avg_seen": 186.42,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-02T13:14:00-06:00",
         "last_flightNumber": "1401",
@@ -13993,15 +14104,6 @@
         "last_price": 193.0,
         "min_seen": 150.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-12-07T13:19:00-06:00",
-            "flightNumber": "1401",
-            "link": "https://www.aviasales.com/search/BNA0712ONT1?t=F917966495401796689200000781BNADENONT_849f2ca57aeac117a4c9a0093ed7a461_12862&search_date=11112026&expected_price_uuid=01a1c8cc-b589-8040-6969-b40f722948c1&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tmYK03HPgbZkma7njaZpug&expected_price_source=share&expected_price_currency=usd&expected_price=155",
-            "price": 155.0,
-            "returnDate": null,
-            "ts": "2026-11-15T12:58:06.923050+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-12-07T13:19:00-06:00",
@@ -14532,11 +14634,20 @@
             "price": 193.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649556+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-02T13:14:00-06:00",
+            "flightNumber": "1401",
+            "link": "https://www.aviasales.com/search/BNA0212ONT1?t=F917962172401796250000000666BNADENONT_6c969c442418f0d0ae8791cbb18123d6_15928&search_date=26112026&expected_price_uuid=01a21643-dbb5-8040-ae8d-1b91397e9607&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M2YoMke-7Oj4YHvou6Sm0w&expected_price_source=share&expected_price_currency=usd&expected_price=193",
+            "price": 193.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295892+00:00"
           }
         ]
       },
       "ORF": {
-        "avg_seen": 122.14,
+        "avg_seen": 122.88,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-02T14:47:00-06:00",
         "last_flightNumber": "2586",
@@ -14606,11 +14717,20 @@
             "price": 128.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649736+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-02T14:47:00-06:00",
+            "flightNumber": "2586",
+            "link": "https://www.aviasales.com/search/BNA0212ORF1?t=F917962228201796315460001484BNAMCOORF_471c7f3a03cbe9a7a9ced615cd66cbd8_10516&search_date=27112026&expected_price_uuid=01a21f08-818b-8040-a4d7-df0f6d380458&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=njFOlb-buZgkWOrBpG9JrA&expected_price_source=share&expected_price_currency=usd&expected_price=128",
+            "price": 128.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.720476+00:00"
           }
         ]
       },
       "ORL": {
-        "avg_seen": 73.83,
+        "avg_seen": 72.18,
         "last_airline": "Allegiant Air",
         "last_departureDate": "2027-02-01T15:30:00-06:00",
         "last_flightNumber": "1965",
@@ -14618,15 +14738,6 @@
         "last_price": 26.0,
         "min_seen": 26.0,
         "samples": [
-          {
-            "airline": "Allegiant Air",
-            "departureDate": "2026-12-03T14:25:00-06:00",
-            "flightNumber": "356",
-            "link": "https://www.aviasales.com/search/BNA0312ORL1?t=G417963079001796335680000403BNAFLLMCO_f456df8119578dedbbaeb3826182d94f_10338&search_date=13112026&expected_price_uuid=01a1d6a1-a466-8040-690d-17a313b58675&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j-tvUYPLeE3SIY5teJ8skA&expected_price_source=share&expected_price_currency=usd&expected_price=125",
-            "price": 125.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307481+00:00"
-          },
           {
             "airline": "Allegiant Air",
             "departureDate": "2026-12-03T14:25:00-06:00",
@@ -15157,11 +15268,20 @@
             "price": 26.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:54.676024+00:00"
+          },
+          {
+            "airline": "Allegiant Air",
+            "departureDate": "2027-02-01T15:30:00-06:00",
+            "flightNumber": "1965",
+            "link": "https://www.aviasales.com/search/BNA0102ORL1?t=G418014958001801506120000112BNASFB_d429992129522a2d188131067ae6991d_2142&search_date=30112026&expected_price_uuid=01a22cec-efb2-8030-67b1-e2e37db870b0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=VYKVHlxdpmM8k-VVZ_7eIA&expected_price_source=share&expected_price_currency=usd&expected_price=26",
+            "price": 26.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:17.525885+00:00"
           }
         ]
       },
       "PDX": {
-        "avg_seen": 194.13,
+        "avg_seen": 193.78,
         "last_airline": "Southwest Airlines",
         "last_departureDate": "2026-12-23T22:50:00-06:00",
         "last_flightNumber": "4721",
@@ -15169,12 +15289,6 @@
         "last_price": 159.0,
         "min_seen": 159.0,
         "samples": [
-          {
-            "departureDate": "2026-12-22T20:00:00-06:00",
-            "price": 180.0,
-            "returnDate": null,
-            "ts": "2026-11-13T16:59:49.523182+00:00"
-          },
           {
             "airline": "Southwest Airlines",
             "departureDate": "2026-12-22T20:00:00-06:00",
@@ -15705,6 +15819,15 @@
             "price": 159.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649625+00:00"
+          },
+          {
+            "airline": "Southwest Airlines",
+            "departureDate": "2026-12-23T22:50:00-06:00",
+            "flightNumber": "4721",
+            "link": "https://www.aviasales.com/search/BNA2312PDX1?t=WN17980662001798108800000830BNALASPDX_f14d0db95eee73393b52c2fefea3e368_13155&search_date=25112026&expected_price_uuid=01a21317-aef6-8040-6259-e6c870fc366e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IKOcv4x-oZOOYvXgy134zg&expected_price_source=share&expected_price_currency=usd&expected_price=159",
+            "price": 159.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295937+00:00"
           }
         ]
       },
@@ -17148,7 +17271,7 @@
         ]
       },
       "SAN": {
-        "avg_seen": 280.12,
+        "avg_seen": 275.12,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-01T13:14:00-06:00",
         "last_flightNumber": "1401",
@@ -17434,6 +17557,15 @@
             "price": 115.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.649607+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-01T13:14:00-06:00",
+            "flightNumber": "1401",
+            "link": "https://www.aviasales.com/search/BNA0112SAN1?t=F917961308401796169420000763BNADENSAN_287bcc7b0e58774f5c35fd50f0c90106_9395&search_date=29112026&expected_price_uuid=01a2259b-e412-8040-ae63-3320bee582d9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7tyUq0uvSjKxK1z9bZD-6A&expected_price_source=share&expected_price_currency=usd&expected_price=115",
+            "price": 115.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295925+00:00"
           }
         ]
       },
@@ -17910,7 +18042,7 @@
         ]
       },
       "SFO": {
-        "avg_seen": 246.75,
+        "avg_seen": 240.54,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-19T16:59:00-06:00",
         "last_flightNumber": "1783",
@@ -18025,27 +18157,27 @@
             "price": 166.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:57.281378+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-19T16:59:00-06:00",
+            "flightNumber": "1783",
+            "link": "https://www.aviasales.com/search/BNA1912SFO1?t=F917976995401797726900000576BNADENSFO_50aa9fc7d5e2f0d9c2eefb3f02eac210_13583&search_date=28112026&expected_price_uuid=01a223f2-0648-8040-ac08-1771b2749ee9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1GNZbWBKLxgFh8_SNil7oA&expected_price_source=share&expected_price_currency=usd&expected_price=166",
+            "price": 166.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858759+00:00"
           }
         ]
       },
       "SJU": {
-        "avg_seen": 105.17,
+        "avg_seen": 104.98,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-03T11:26:00-06:00",
         "last_flightNumber": "2586",
-        "last_link": "https://www.aviasales.com/search/BNA0312SJU1?t=F917962971601796340480000602BNAMCOSJU_3dd90ea7cf2b85975387b0f67339f0a7_7477&search_date=30112026&expected_price_uuid=01a22ec7-c24c-8031-60d9-3ce27cdf1480&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nDoZxQqPKLhoCko2U1OjDg&expected_price_source=share&expected_price_currency=usd&expected_price=91",
-        "last_price": 91.0,
+        "last_link": "https://www.aviasales.com/search/BNA0312SJU1?t=F917962971601796350260000765BNAMCOSJU_66e456d9fedc62c04efbcdc7b13c168a_8400&search_date=01122026&expected_price_uuid=01a22f56-9be1-8040-299e-835852137c2f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qk9uQMcW6pW6de1MIXzGgg&expected_price_source=share&expected_price_currency=usd&expected_price=102",
+        "last_price": 102.0,
         "min_seen": 91.0,
         "samples": [
-          {
-            "airline": "JetBlue",
-            "departureDate": "2026-12-03T18:09:00-06:00",
-            "flightNumber": "682",
-            "link": "https://www.aviasales.com/search/BNA0312SJU1?t=B617963213401796349540000350BNAFLLSJU_9eed34876f48197105655fb25f59b5f6_9360&search_date=14112026&expected_price_uuid=01a1dc54-d486-8031-2ded-1b0821b2f6e3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=krMt10-o-lK4EGLgDZo9pA&expected_price_source=share&expected_price_currency=usd&expected_price=113",
-            "price": 113.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307567+00:00"
-          },
           {
             "airline": "JetBlue",
             "departureDate": "2026-12-03T18:09:00-06:00",
@@ -18576,6 +18708,15 @@
             "price": 91.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:58.410711+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-03T11:26:00-06:00",
+            "flightNumber": "2586",
+            "link": "https://www.aviasales.com/search/BNA0312SJU1?t=F917962971601796350260000765BNAMCOSJU_66e456d9fedc62c04efbcdc7b13c168a_8400&search_date=01122026&expected_price_uuid=01a22f56-9be1-8040-299e-835852137c2f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qk9uQMcW6pW6de1MIXzGgg&expected_price_source=share&expected_price_currency=usd&expected_price=102",
+            "price": 102.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:20.295852+00:00"
           }
         ]
       },
@@ -19196,7 +19337,7 @@
         ]
       },
       "TAS": {
-        "avg_seen": 618.96,
+        "avg_seen": 618.65,
         "last_airline": "American Airlines",
         "last_departureDate": "2027-01-12T10:34:00-06:00",
         "last_flightNumber": "4712",
@@ -19644,11 +19785,20 @@
             "price": 603.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:55.975779+00:00"
+          },
+          {
+            "airline": "American Airlines",
+            "departureDate": "2027-01-12T10:34:00-06:00",
+            "flightNumber": "4712",
+            "link": "https://www.aviasales.com/search/BNA1201TAS1?t=EY17997500401799890800001686BNAJFKAUHTAS_63d396c27df290e004f65f5d4325a603_49752&search_date=30112026&expected_price_uuid=01a22a22-d58a-8040-2010-e0436657c95a&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=IhdeyMJr7r0j1VO09J9-3A&expected_price_source=share&expected_price_currency=usd&expected_price=603",
+            "price": 603.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858710+00:00"
           }
         ]
       },
       "TPA": {
-        "avg_seen": 147.47,
+        "avg_seen": 147.35,
         "last_airline": "Southwest Airlines",
         "last_departureDate": "2026-12-16T06:00:00-06:00",
         "last_flightNumber": "351",
@@ -19656,15 +19806,6 @@
         "last_price": 103.0,
         "min_seen": 103.0,
         "samples": [
-          {
-            "airline": "Allegiant Air",
-            "departureDate": "2026-12-06T14:25:00-06:00",
-            "flightNumber": "1973",
-            "link": "https://www.aviasales.com/search/BNA0612TPA1?t=G417965671001796627400000945BNAFLLTPA_1ef2e8983e3213acc66ec3b61254d49c_9112&search_date=14112026&expected_price_uuid=01a1db2d-335f-8040-62f3-7470ac25c4f2&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=nBLzZIv_HN5j1ApxZNPJXA&expected_price_source=share&expected_price_currency=usd&expected_price=110",
-            "price": 110.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307493+00:00"
-          },
           {
             "airline": "Allegiant Air",
             "departureDate": "2026-12-06T14:25:00-06:00",
@@ -20195,11 +20336,20 @@
             "price": 103.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:55.975742+00:00"
+          },
+          {
+            "airline": "Southwest Airlines",
+            "departureDate": "2026-12-16T06:00:00-06:00",
+            "flightNumber": "351",
+            "link": "https://www.aviasales.com/search/BNA1612TPA1?t=WN17974008001797411000000110BNATPA_35f6179f4ed60e3f0aa91a5dbab2e5bf_8505&search_date=25112026&expected_price_uuid=01a214a1-1676-8040-6fcc-a8513acf7f21&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uYV2aq8_5fr6OVTIVlkuDg&expected_price_source=share&expected_price_currency=usd&expected_price=103",
+            "price": 103.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858692+00:00"
           }
         ]
       },
       "WAS": {
-        "avg_seen": 136.3,
+        "avg_seen": 134.83,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-04T13:14:00-06:00",
         "last_flightNumber": "1401",
@@ -20207,15 +20357,6 @@
         "last_price": 91.0,
         "min_seen": 87.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-11-20T17:30:00-06:00",
-            "flightNumber": "2139",
-            "link": "https://www.aviasales.com/search/BNA2011WAS1?t=F917951958001795237800000640BNALASIAD_233885ebfebe1e1eaaa667bc59e59523_14890&search_date=10112026&expected_price_uuid=01a1c7b4-b30b-8030-6e25-292ea82dc042&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RCx2aMnu8h3uiycatAzCHw&expected_price_source=share&expected_price_currency=usd&expected_price=179",
-            "price": 179.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.307597+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-11-20T17:30:00-06:00",
@@ -20746,6 +20887,15 @@
             "price": 91.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:54.676060+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-04T13:14:00-06:00",
+            "flightNumber": "1401",
+            "link": "https://www.aviasales.com/search/BNA0412WAS1?t=F917963900401796421300000461BNADENDCA_1d052567cca85f4b7fd690550e4c6ffe_7472&search_date=24112026&expected_price_uuid=01a20e18-55dc-8031-24f4-3302a21389ad&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R3qFTDDbwN9rHDwxjTx0Zw&expected_price_source=share&expected_price_currency=usd&expected_price=91",
+            "price": 91.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:18.858656+00:00"
           }
         ]
       },
@@ -21392,7 +21542,7 @@
         ]
       },
       "ATL": {
-        "avg_seen": 131.32,
+        "avg_seen": 130.55,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-01-18T15:27:00-08:00",
         "last_flightNumber": "1630",
@@ -21400,15 +21550,6 @@
         "last_price": 98.0,
         "min_seen": 98.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-12-06T06:30:00-08:00",
-            "flightNumber": "1434",
-            "link": "https://www.aviasales.com/search/LAX0612ATL1?t=F917965386001796604240000914LAXIAHATL_e6a8eb0fd39b7fdda72548b58bb0a291_11928&search_date=16112026&expected_price_uuid=01a1e24d-0f7b-8040-6d96-1263d46c1be0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G0TE2dVxRJ38lTEnQvzSZQ&expected_price_source=share&expected_price_currency=usd&expected_price=144",
-            "price": 144.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:15.123194+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-12-06T06:30:00-08:00",
@@ -21939,27 +22080,27 @@
             "price": 98.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332723+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-01-18T15:27:00-08:00",
+            "flightNumber": "1630",
+            "link": "https://www.aviasales.com/search/LAX1801ATL1?t=F918002860201800437400002343LAXLASDFWATL_b410bb7ff660904e80d06ec1c4d2021d_8041&search_date=24112026&expected_price_uuid=01a20f7b-356a-8031-69c6-c7e7a366367c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oiyPw8ygtEgOcZGVfjC2sg&expected_price_source=share&expected_price_currency=usd&expected_price=98",
+            "price": 98.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784171+00:00"
           }
         ]
       },
       "BKK": {
-        "avg_seen": 349.2,
-        "last_airline": "United Airlines",
-        "last_departureDate": "2026-12-03T19:45:00-08:00",
-        "last_flightNumber": "1195",
-        "last_link": "https://www.aviasales.com/search/LAX0312BKK1?t=UA17963271001796470200001485LAXSFOHKGBKK_8348385159a8305a311d2136b2b01347_33033&search_date=24112026&expected_price_uuid=01a20e62-6fc5-8040-a65f-a430dd9eed86&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=C1_Cjpp206Bvv0XzlFw0kQ&expected_price_source=share&expected_price_currency=usd&expected_price=402",
-        "last_price": 402.0,
-        "min_seen": 293.0,
+        "avg_seen": 346.03,
+        "last_airline": "Cathay Pacific",
+        "last_departureDate": "2027-01-19T22:45:00-08:00",
+        "last_flightNumber": "881",
+        "last_link": "https://www.aviasales.com/search/LAX1901BKK1?t=CX18003987001800546900001570LAXHKGBKK_a6f334ff9183b6f02d2c1247f2922e36_20494&search_date=30112026&expected_price_uuid=01a22e4b-583c-8040-2beb-4227fb180a61&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=WHBut77KUAcsO7bkyWNumg&expected_price_source=share&expected_price_currency=usd&expected_price=249",
+        "last_price": 249.0,
+        "min_seen": 249.0,
         "samples": [
-          {
-            "airline": "Asiana Airlines",
-            "departureDate": "2026-12-08T09:00:00-08:00",
-            "flightNumber": "201",
-            "link": "https://www.aviasales.com/search/LAX0812BKK1?t=OZ17967204001796900700002105LAXICNBKK_8af81eddff23789f8ed9096aa2df5e04_36291&search_date=12112026&expected_price_uuid=01a1d093-bd6c-8040-2c7e-cbff147430b2&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=I4UCeWddLpky2PHGbB10ww&expected_price_source=share&expected_price_currency=usd&expected_price=439",
-            "price": 439.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:13.042238+00:00"
-          },
           {
             "airline": "Asiana Airlines",
             "departureDate": "2026-12-08T09:00:00-08:00",
@@ -22490,6 +22631,15 @@
             "price": 402.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332565+00:00"
+          },
+          {
+            "airline": "Cathay Pacific",
+            "departureDate": "2027-01-19T22:45:00-08:00",
+            "flightNumber": "881",
+            "link": "https://www.aviasales.com/search/LAX1901BKK1?t=CX18003987001800546900001570LAXHKGBKK_a6f334ff9183b6f02d2c1247f2922e36_20494&search_date=30112026&expected_price_uuid=01a22e4b-583c-8040-2beb-4227fb180a61&static_fare_key=TY%7CP0%7CH1%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=WHBut77KUAcsO7bkyWNumg&expected_price_source=share&expected_price_currency=usd&expected_price=249",
+            "price": 249.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:26.348617+00:00"
           }
         ]
       },
@@ -22757,7 +22907,7 @@
         ]
       },
       "BOS": {
-        "avg_seen": 135.13,
+        "avg_seen": 135.12,
         "last_airline": "JetBlue",
         "last_departureDate": "2026-12-14T12:02:00-08:00",
         "last_flightNumber": "288",
@@ -22765,15 +22915,6 @@
         "last_price": 139.0,
         "min_seen": 123.0,
         "samples": [
-          {
-            "airline": "American Airlines",
-            "departureDate": "2026-12-12T15:25:00-08:00",
-            "flightNumber": "382",
-            "link": "https://www.aviasales.com/search/LAX1212BOS1?t=AA17970891001797118560000311LAXBOS_bb72bfb9575dc0cf646a1a4794093a16_11597&search_date=14112026&expected_price_uuid=01a1db4f-f7f7-8040-a47c-69ee5fee2709&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i_BktbE9jzk-t7TTdwLzFw&expected_price_source=share&expected_price_currency=usd&expected_price=140",
-            "price": 140.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:15.123302+00:00"
-          },
           {
             "airline": "American Airlines",
             "departureDate": "2026-12-12T15:25:00-08:00",
@@ -23304,27 +23445,27 @@
             "price": 139.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332611+00:00"
+          },
+          {
+            "airline": "JetBlue",
+            "departureDate": "2026-12-14T12:02:00-08:00",
+            "flightNumber": "288",
+            "link": "https://www.aviasales.com/search/LAX1412BOS1?t=B617972497201797280200000328LAXBOS_18e1a2cd7f7f1495f46114ba543563ee_11442&search_date=30112026&expected_price_uuid=01a22ae7-4fa7-8040-a519-36cabb2d508a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cMJt_GhUi664qWPYE0249A&expected_price_source=share&expected_price_currency=usd&expected_price=139",
+            "price": 139.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:26.348543+00:00"
           }
         ]
       },
       "CHI": {
-        "avg_seen": 102.23,
-        "last_airline": "Frontier Airlines",
-        "last_departureDate": "2027-03-01T00:47:00-08:00",
-        "last_flightNumber": "2446",
-        "last_link": "https://www.aviasales.com/search/LAX0103CHI1?t=F918038620201803884700000258LAXORD_73de419f71660714f866fc3d93b8dcae_9091&search_date=24112026&expected_price_uuid=01a20bc7-f484-8040-aacc-fc8deba2dba9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UC3GtWdqYlpcOlT_JAI8mg&expected_price_source=share&expected_price_currency=usd&expected_price=111",
-        "last_price": 111.0,
+        "avg_seen": 103.37,
+        "last_airline": "American Airlines",
+        "last_departureDate": "2026-12-12T18:09:00-08:00",
+        "last_flightNumber": "1433",
+        "last_link": "https://www.aviasales.com/search/LAX1212CHI1?t=AA17970989401797120660000242LAXORD_e8d2d2932383f69ecf4e8c9760849e2b_13507&search_date=01122026&expected_price_uuid=01a2304e-9a24-8040-a042-2afa527f5def&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oXlDlD4R7Yijrkzws94PVg&expected_price_source=share&expected_price_currency=usd&expected_price=164",
+        "last_price": 164.0,
         "min_seen": 79.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-02-16T00:47:00-08:00",
-            "flightNumber": "2446",
-            "link": "https://www.aviasales.com/search/LAX1602CHI1?t=F918027388201802761500000258LAXORD_0e509a24527f083c08c75919259cf4ba_7952&search_date=15112026&expected_price_uuid=01a1df11-b1e1-8040-a945-fc6310f2d73d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UC3GtWdqYlpcOlT_JAI8mg&expected_price_source=share&expected_price_currency=usd&expected_price=96",
-            "price": 96.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:11.614092+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2027-02-16T00:47:00-08:00",
@@ -23855,16 +23996,25 @@
             "price": 111.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:02.991223+00:00"
+          },
+          {
+            "airline": "American Airlines",
+            "departureDate": "2026-12-12T18:09:00-08:00",
+            "flightNumber": "1433",
+            "link": "https://www.aviasales.com/search/LAX1212CHI1?t=AA17970989401797120660000242LAXORD_e8d2d2932383f69ecf4e8c9760849e2b_13507&search_date=01122026&expected_price_uuid=01a2304e-9a24-8040-a042-2afa527f5def&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oXlDlD4R7Yijrkzws94PVg&expected_price_source=share&expected_price_currency=usd&expected_price=164",
+            "price": 164.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.902997+00:00"
           }
         ]
       },
       "CUN": {
-        "avg_seen": 187.19,
-        "last_airline": "Viva Aerobus",
-        "last_departureDate": "2026-11-30T23:20:00-08:00",
-        "last_flightNumber": "623",
-        "last_link": "https://www.aviasales.com/search/LAX3011CUN1?t=VB17960808001796151720001002LAXMTYCUN_d64b0fbd83575e3ce97ba81306f895e1_15554&search_date=24112026&expected_price_uuid=01a20cf0-7f06-8030-a29e-4f18d6ff3c24&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=i3uLJRwbJ-xjx93objXjOw&expected_price_source=share&expected_price_currency=usd&expected_price=190",
-        "last_price": 190.0,
+        "avg_seen": 192.94,
+        "last_airline": "Volaris",
+        "last_departureDate": "2026-12-25T18:33:00-08:00",
+        "last_flightNumber": "1717",
+        "last_link": "https://www.aviasales.com/search/LAX2512CUN1?t=Y417982235801798278060000728LAXGDLCUN_f9aaa24ad8b62e257d5c361f089fb990_23476&search_date=25112026&expected_price_uuid=01a2121d-53a3-8030-a47c-1f584bf010e0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ps0KK7f-CruBhuxL3prk0w&expected_price_source=share&expected_price_currency=usd&expected_price=285",
+        "last_price": 285.0,
         "min_seen": 187.0,
         "samples": [
           {
@@ -24010,6 +24160,15 @@
             "price": 190.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332783+00:00"
+          },
+          {
+            "airline": "Volaris",
+            "departureDate": "2026-12-25T18:33:00-08:00",
+            "flightNumber": "1717",
+            "link": "https://www.aviasales.com/search/LAX2512CUN1?t=Y417982235801798278060000728LAXGDLCUN_f9aaa24ad8b62e257d5c361f089fb990_23476&search_date=25112026&expected_price_uuid=01a2121d-53a3-8030-a47c-1f584bf010e0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ps0KK7f-CruBhuxL3prk0w&expected_price_source=share&expected_price_currency=usd&expected_price=285",
+            "price": 285.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784229+00:00"
           }
         ]
       },
@@ -24565,7 +24724,7 @@
         ]
       },
       "DFW": {
-        "avg_seen": 142.2,
+        "avg_seen": 142.0,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-01-11T16:34:00-08:00",
         "last_flightNumber": "1630",
@@ -24573,15 +24732,6 @@
         "last_price": 60.0,
         "min_seen": 60.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2026-12-02T19:41:00-08:00",
-            "flightNumber": "2264",
-            "link": "https://www.aviasales.com/search/LAX0212DFW1?t=F917962404601796276340000478LAXLASDFW_7c4a3c9a43002c42fb307d495659795b_5945&search_date=16112026&expected_price_uuid=01a1e28c-ff2c-8040-69a8-ea97f29a0b54&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3PSLglgUC5oItwFwwt6HHg&expected_price_source=share&expected_price_currency=usd&expected_price=72",
-            "price": 72.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:10.299614+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-11-19T21:57:00-08:00",
@@ -25112,6 +25262,15 @@
             "price": 60.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:02.991350+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-01-11T16:34:00-08:00",
+            "flightNumber": "1630",
+            "link": "https://www.aviasales.com/search/LAX1101DFW1?t=F917996852401799786940001575LAXLASDFW_8a5bc0919939261a0c5c364a92203bd2_4929&search_date=27112026&expected_price_uuid=01a21f43-5f12-8040-2b57-e6cc268b7451&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=_7ce-F-nxGTdNY0YaSbvcg&expected_price_source=share&expected_price_currency=usd&expected_price=60",
+            "price": 60.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:24.928754+00:00"
           }
         ]
       },
@@ -25550,7 +25709,7 @@
         ]
       },
       "EVN": {
-        "avg_seen": 420.87,
+        "avg_seen": 419.17,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-02-27T11:32:00-08:00",
         "last_flightNumber": "1062",
@@ -25558,15 +25717,6 @@
         "last_price": 387.0,
         "min_seen": 359.0,
         "samples": [
-          {
-            "airline": "United Airlines",
-            "departureDate": "2027-05-03T14:12:00-07:00",
-            "flightNumber": "2487",
-            "link": "https://www.aviasales.com/search/LAX0305EVN1?t=UA18093535201809515400002038LAXORDMXPEVN_69de78e8ddc34d616301992d2fc94862_40467&search_date=14112026&expected_price_uuid=01a1d823-440c-8040-2ff5-3b435bd69009&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=eaFUbovHE11aIgN-8GxjMQ&expected_price_source=share&expected_price_currency=usd&expected_price=489",
-            "price": 489.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:10.299601+00:00"
-          },
           {
             "airline": "United Airlines",
             "departureDate": "2027-05-03T14:12:00-07:00",
@@ -26097,11 +26247,20 @@
             "price": 387.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:02.991302+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-02-27T11:32:00-08:00",
+            "flightNumber": "1062",
+            "link": "https://www.aviasales.com/search/LAX2702EVN1?t=WS18037279201803943800002878LAXPHXYYCCDGBVAEVN_04c0ab3a35fd42a09546b471595a2bc5_31812&search_date=27112026&expected_price_uuid=01a21bab-ff36-8040-adb4-2b67edd47469&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2YtyK1iR1EjI1KaOIuQx2A&expected_price_source=share&expected_price_currency=usd&expected_price=387",
+            "price": 387.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:22.902258+00:00"
           }
         ]
       },
       "FLL": {
-        "avg_seen": 146.72,
+        "avg_seen": 147.15,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-01-15T06:00:00-08:00",
         "last_flightNumber": "2564",
@@ -26109,15 +26268,6 @@
         "last_price": 162.0,
         "min_seen": 136.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-01-15T15:10:00-08:00",
-            "flightNumber": "1756",
-            "link": "https://www.aviasales.com/search/LAX1501FLL1?t=F918000258001800122880001438LAXIAHFLL_438037a607e9c4ac0fd33b8f5138d8f5_11243&search_date=14112026&expected_price_uuid=01a1d927-5dfd-8040-27f7-3eb89bec476c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7s4Jx26Tu8jnKYAP_nhvzw&expected_price_source=share&expected_price_currency=usd&expected_price=136",
-            "price": 136.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:12.318879+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2027-01-15T15:10:00-08:00",
@@ -26648,11 +26798,20 @@
             "price": 162.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:02.991336+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-01-15T06:00:00-08:00",
+            "flightNumber": "2564",
+            "link": "https://www.aviasales.com/search/LAX1501FLL1?t=F917999928001800036120000542LAXDFWFLL_2a4e878acc39ead1391f9a54e8980fa8_13359&search_date=26112026&expected_price_uuid=01a216e2-7c6c-8040-646d-15f7c7efa83d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-C6weLARTmbypPZ1ScjN4w&expected_price_source=share&expected_price_currency=usd&expected_price=162",
+            "price": 162.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:24.928726+00:00"
           }
         ]
       },
       "GDL": {
-        "avg_seen": 134.97,
+        "avg_seen": 135.62,
         "last_airline": "Aeromexico",
         "last_departureDate": "2027-01-05T23:00:00-08:00",
         "last_flightNumber": "619",
@@ -26660,15 +26819,6 @@
         "last_price": 144.0,
         "min_seen": 105.0,
         "samples": [
-          {
-            "airline": "Volaris",
-            "departureDate": "2027-05-15T00:48:00-07:00",
-            "flightNumber": "1721",
-            "link": "https://www.aviasales.com/search/LAX1505GDL1?t=Y418103420801810357200000192LAXGDL_b2e5661bd56663922f9c374593e9a8ba_8721&search_date=14112026&expected_price_uuid=01a1d795-c416-8040-257d-9c1af0d2f3d1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0_Avpxtj_OC-cIr2243hOw&expected_price_source=share&expected_price_currency=usd&expected_price=105",
-            "price": 105.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:07.554892+00:00"
-          },
           {
             "airline": "Volaris",
             "departureDate": "2027-05-15T00:48:00-07:00",
@@ -27199,11 +27349,20 @@
             "price": 144.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:01.937601+00:00"
+          },
+          {
+            "airline": "Aeromexico",
+            "departureDate": "2027-01-05T23:00:00-08:00",
+            "flightNumber": "619",
+            "link": "https://www.aviasales.com/search/LAX0501GDL1?t=AM17991900001799231040000564LAXMEXGDL_9c4fd69f0587709a4690a647ef3d9106_11828&search_date=26112026&expected_price_uuid=01a21a0e-6015-8040-a5f8-f210deb7d99f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=G94098xZhsK-bFD2n5fMnQ&expected_price_source=share&expected_price_currency=usd&expected_price=144",
+            "price": 144.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.902939+00:00"
           }
         ]
       },
       "GUA": {
-        "avg_seen": 291.13,
+        "avg_seen": 290.92,
         "last_airline": "Q6",
         "last_departureDate": "2027-04-05T09:01:00-07:00",
         "last_flightNumber": "4063",
@@ -27211,15 +27370,6 @@
         "last_price": 223.0,
         "min_seen": 223.0,
         "samples": [
-          {
-            "airline": "Q6",
-            "departureDate": "2026-11-23T08:01:00-08:00",
-            "flightNumber": "4063",
-            "link": "https://www.aviasales.com/search/LAX2311GUA1?t=Q617954208601795444920000281LAXGUA_2b9838d3521a85d9d708c68cbb8c7975_19470&search_date=10112026&expected_price_uuid=01a1c338-10a8-8040-65c9-06402210198f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8T4NonjxNaO5M2F0i-KG6w&expected_price_source=share&expected_price_currency=usd&expected_price=236",
-            "price": 236.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:09.080044+00:00"
-          },
           {
             "airline": "Q6",
             "departureDate": "2026-11-23T08:01:00-08:00",
@@ -27750,27 +27900,27 @@
             "price": 223.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:01.937673+00:00"
+          },
+          {
+            "airline": "Q6",
+            "departureDate": "2027-04-05T09:01:00-07:00",
+            "flightNumber": "4063",
+            "link": "https://www.aviasales.com/search/LAX0504GUA1?t=Q618069156601806936120000281LAXGUA_926f476a457ed7daa5be5b8115b4ac22_18371&search_date=30112026&expected_price_uuid=01a229c9-6dc6-8040-aba3-5d298371e272&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=N7niZnw1iCNBJ5buISl2bQ&expected_price_source=share&expected_price_currency=usd&expected_price=223",
+            "price": 223.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.902981+00:00"
           }
         ]
       },
       "HNL": {
-        "avg_seen": 222.0,
-        "last_airline": "Alaska Airlines",
-        "last_departureDate": "2027-03-10T07:15:00-08:00",
-        "last_flightNumber": "963",
-        "last_link": "https://www.aviasales.com/search/LAX1003HNL1?t=AS18046629001804696200000675LAXLIHHNL_1aefcbe482c0a91520cf2490bd825827_15870&search_date=24112026&expected_price_uuid=01a20bfe-dd7b-8040-a060-8a05df650c06&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=SFaO6Cfmez-JoYVCrQNbOQ&expected_price_source=share&expected_price_currency=usd&expected_price=194",
-        "last_price": 194.0,
+        "avg_seen": 222.38,
+        "last_airline": "American Airlines",
+        "last_departureDate": "2027-09-21T14:54:00-07:00",
+        "last_flightNumber": "143",
+        "last_link": "https://www.aviasales.com/search/LAX2109HNL1?t=AA18215384401821548460000347LAXHNL_b1b3a307d480cf0efb378c3b79e25e47_18512&search_date=25112026&expected_price_uuid=01a21319-6539-8030-66b8-b4bd69320c88&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vc3V53Hg88oFGkHcN0ILuA&expected_price_source=share&expected_price_currency=usd&expected_price=224",
+        "last_price": 224.0,
         "min_seen": 194.0,
         "samples": [
-          {
-            "airline": "American Airlines",
-            "departureDate": "2027-02-23T15:41:00-08:00",
-            "flightNumber": "143",
-            "link": "https://www.aviasales.com/search/LAX2302HNL1?t=AA18033972601803411660000360LAXHNL_2030f6650f80c842a378e525ec872daf_16693&search_date=10112026&expected_price_uuid=01a1c67f-9ae8-8040-627d-5609ac06dca7&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HEXQ1iQ-lvb7jkR1_FY1kA&expected_price_source=share&expected_price_currency=usd&expected_price=201",
-            "price": 201.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:14.037731+00:00"
-          },
           {
             "airline": "American Airlines",
             "departureDate": "2027-02-23T15:41:00-08:00",
@@ -28301,11 +28451,20 @@
             "price": 194.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332651+00:00"
+          },
+          {
+            "airline": "American Airlines",
+            "departureDate": "2027-09-21T14:54:00-07:00",
+            "flightNumber": "143",
+            "link": "https://www.aviasales.com/search/LAX2109HNL1?t=AA18215384401821548460000347LAXHNL_b1b3a307d480cf0efb378c3b79e25e47_18512&search_date=25112026&expected_price_uuid=01a21319-6539-8030-66b8-b4bd69320c88&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vc3V53Hg88oFGkHcN0ILuA&expected_price_source=share&expected_price_currency=usd&expected_price=224",
+            "price": 224.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:26.348601+00:00"
           }
         ]
       },
       "HOU": {
-        "avg_seen": 101.75,
+        "avg_seen": 102.08,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-01-18T15:10:00-08:00",
         "last_flightNumber": "1756",
@@ -28313,15 +28472,6 @@
         "last_price": 93.0,
         "min_seen": 73.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-01-12T15:10:00-08:00",
-            "flightNumber": "1756",
-            "link": "https://www.aviasales.com/search/LAX1201HOU1?t=F917997666001799786520000212LAXIAH_7047de64ea7288934e011c199227abae_6047&search_date=15112026&expected_price_uuid=01a1e069-2acc-8040-6841-c3903932c571&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9T0WnIIPwbrPloWGDWTKzg&expected_price_source=share&expected_price_currency=usd&expected_price=73",
-            "price": 73.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:13.042262+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2027-01-12T15:10:00-08:00",
@@ -28852,11 +29002,20 @@
             "price": 93.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332580+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-01-18T15:10:00-08:00",
+            "flightNumber": "1756",
+            "link": "https://www.aviasales.com/search/LAX1801HOU1?t=F918002850001800304920000212LAXIAH_2cc11e12414475672fb29abd54ad42eb_7638&search_date=28112026&expected_price_uuid=01a21f9f-e2ec-8040-a4a0-0044133cf915&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9T0WnIIPwbrPloWGDWTKzg&expected_price_source=share&expected_price_currency=usd&expected_price=93",
+            "price": 93.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:24.928820+00:00"
           }
         ]
       },
       "IST": {
-        "avg_seen": 368.83,
+        "avg_seen": 365.32,
         "last_airline": "United Airlines",
         "last_departureDate": "2027-04-07T15:05:00-07:00",
         "last_flightNumber": "8844",
@@ -28864,15 +29023,6 @@
         "last_price": 345.0,
         "min_seen": 325.0,
         "samples": [
-          {
-            "airline": "United Airlines",
-            "departureDate": "2027-05-22T17:00:00-07:00",
-            "flightNumber": "2780",
-            "link": "https://www.aviasales.com/search/LAX2205IST1?t=UA18110052001811195400002570LAXORDFRAIST_de087cfc4ed712658d6e26456e155092_45854&search_date=09112026&expected_price_uuid=01a1c2a7-e7f3-8030-a092-8f6f6da8a754&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=t01VTIHp8eSlEQ3VmnR1Ig&expected_price_source=share&expected_price_currency=usd&expected_price=556",
-            "price": 556.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:14.037755+00:00"
-          },
           {
             "airline": "United Airlines",
             "departureDate": "2027-05-22T17:00:00-07:00",
@@ -29403,11 +29553,20 @@
             "price": 345.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332676+00:00"
+          },
+          {
+            "airline": "United Airlines",
+            "departureDate": "2027-04-07T15:05:00-07:00",
+            "flightNumber": "8844",
+            "link": "https://www.aviasales.com/search/LAX0704IST1?t=LH18071103001807221000001245LAXFRAIST_8441da7349a3a7abb9308b66ea4516c8_28198&search_date=28112026&expected_price_uuid=01a2246a-6c65-8040-66a3-7eb65663fb95&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MU_FC4N_Nu-a43XPwTLyUQ&expected_price_source=share&expected_price_currency=usd&expected_price=345",
+            "price": 345.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784107+00:00"
           }
         ]
       },
       "LAS": {
-        "avg_seen": 45.62,
+        "avg_seen": 45.67,
         "last_airline": "American Airlines",
         "last_departureDate": "2026-12-08T20:41:00-08:00",
         "last_flightNumber": "314",
@@ -29415,15 +29574,6 @@
         "last_price": 53.0,
         "min_seen": 27.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-01-05T09:34:00-08:00",
-            "flightNumber": "1184",
-            "link": "https://www.aviasales.com/search/LAX0501LAS1?t=F917991416401799146140000075LAXLAS_7bb3ccd0ac7da431ab8ff31a100df2c1_4125&search_date=09112026&expected_price_uuid=01a1bfe6-b8bf-8031-2c2a-17cdcd4c7314&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7k0QmRBvJSCknbxPSthzxg&expected_price_source=share&expected_price_currency=usd&expected_price=50",
-            "price": 50.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.473248+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2026-12-07T12:40:00-08:00",
@@ -29954,11 +30104,20 @@
             "price": 53.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:00.854833+00:00"
+          },
+          {
+            "airline": "American Airlines",
+            "departureDate": "2026-12-08T20:41:00-08:00",
+            "flightNumber": "314",
+            "link": "https://www.aviasales.com/search/LAX0812LAS1?t=AA17967624601796767200000079LAXLAS_5387649525467c3a3947b2c4019031c2_4330&search_date=28112026&expected_price_uuid=01a22487-ef7a-8031-2f0a-3d0b30c73de9&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FUyMlI7fYn51v1l5ek-Ppw&expected_price_source=share&expected_price_currency=usd&expected_price=53",
+            "price": 53.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.902920+00:00"
           }
         ]
       },
       "LON": {
-        "avg_seen": 280.32,
+        "avg_seen": 281.2,
         "last_airline": "Iberia",
         "last_departureDate": "2027-05-03T16:35:00-07:00",
         "last_flightNumber": "4237",
@@ -29966,15 +30125,6 @@
         "last_price": 308.0,
         "min_seen": 245.0,
         "samples": [
-          {
-            "airline": "AT",
-            "departureDate": "2027-05-04T10:20:00-07:00",
-            "flightNumber": "251",
-            "link": "https://www.aviasales.com/search/LAX0405LON1?t=AT18094260001809532800001300LAXCMNLGW_68d7eedd5eb8c77ac7fea98d3e3f7fea_21144&search_date=11112026&expected_price_uuid=01a1cc0b-c496-8040-a236-e09ec6ae9006&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=fuU81hKb7bK5ZggQg8U53w&expected_price_source=share&expected_price_currency=usd&expected_price=255",
-            "price": 255.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:15.123319+00:00"
-          },
           {
             "airline": "AT",
             "departureDate": "2027-05-04T10:20:00-07:00",
@@ -30505,11 +30655,20 @@
             "price": 308.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332709+00:00"
+          },
+          {
+            "airline": "Iberia",
+            "departureDate": "2027-05-03T16:35:00-07:00",
+            "flightNumber": "4237",
+            "link": "https://www.aviasales.com/search/LAX0305LON1?t=AS18093621001809428700000630LAXLHR_7c114efbd8c5b7012f37ce07d022cfa4_25309&search_date=25112026&expected_price_uuid=01a2118d-d38d-8040-60f6-e0ab45acbefa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sz1ulx_DHz73-Bvo7_rFuA&expected_price_source=share&expected_price_currency=usd&expected_price=308",
+            "price": 308.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784157+00:00"
           }
         ]
       },
       "MEX": {
-        "avg_seen": 127.83,
+        "avg_seen": 129.05,
         "last_airline": "Volaris",
         "last_departureDate": "2026-12-07T23:48:00-08:00",
         "last_flightNumber": "1721",
@@ -30517,15 +30676,6 @@
         "last_price": 156.0,
         "min_seen": 83.0,
         "samples": [
-          {
-            "airline": "Volaris",
-            "departureDate": "2027-01-26T18:33:00-08:00",
-            "flightNumber": "1717",
-            "link": "https://www.aviasales.com/search/LAX2601MEX1?t=Y418009883801801034640000651LAXGDLTLC_a68c05695d5f65b9726ec6453cd10855_6874&search_date=15112026&expected_price_uuid=01a1e182-62f2-8040-6224-b53c25652468&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=R7kYFWO5xOa4GMVpS1OMwg&expected_price_source=share&expected_price_currency=usd&expected_price=83",
-            "price": 83.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:15.123268+00:00"
-          },
           {
             "airline": "Volaris",
             "departureDate": "2027-01-26T18:33:00-08:00",
@@ -31056,11 +31206,20 @@
             "price": 156.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332532+00:00"
+          },
+          {
+            "airline": "Volaris",
+            "departureDate": "2026-12-07T23:48:00-08:00",
+            "flightNumber": "1721",
+            "link": "https://www.aviasales.com/search/LAX0712MEX1?t=Y417966872801796722980000475LAXGDLNLU_9c006e11a688a95871f55d0afda27d2f_12823&search_date=27112026&expected_price_uuid=01a21abf-351e-8031-2d93-85a627731004&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=y4MCAKPwzc8nPs2siT33vw&expected_price_source=share&expected_price_currency=usd&expected_price=156",
+            "price": 156.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:24.928795+00:00"
           }
         ]
       },
       "MIA": {
-        "avg_seen": 126.25,
+        "avg_seen": 126.12,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-01-15T21:47:00-08:00",
         "last_flightNumber": "3216",
@@ -31068,15 +31227,6 @@
         "last_price": 118.0,
         "min_seen": 111.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-01-15T21:47:00-08:00",
-            "flightNumber": "3216",
-            "link": "https://www.aviasales.com/search/LAX1501MIA1?t=F918000496201800096960000609LAXATLMIA_c8b32355bf87b4a9feaaa3641778f155_10437&search_date=14112026&expected_price_uuid=01a1d927-5dfd-8040-27f7-3eb89bec476c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DbcWRPuMGeC2rciW6YsjAQ&expected_price_source=share&expected_price_currency=usd&expected_price=126",
-            "price": 126.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:15.123291+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2027-01-15T21:47:00-08:00",
@@ -31607,27 +31757,27 @@
             "price": 118.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332689+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-01-15T21:47:00-08:00",
+            "flightNumber": "3216",
+            "link": "https://www.aviasales.com/search/LAX1501MIA1?t=F918000496201800096960000609LAXATLMIA_c8b32355bf87b4a9feaaa3641778f155_9736&search_date=26112026&expected_price_uuid=01a216e2-7c6c-8040-646d-15f7c7efa83d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DbcWRPuMGeC2rciW6YsjAQ&expected_price_source=share&expected_price_currency=usd&expected_price=118",
+            "price": 118.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784123+00:00"
           }
         ]
       },
       "MNL": {
-        "avg_seen": 305.25,
-        "last_airline": "United Airlines",
-        "last_departureDate": "2026-12-09T09:00:00-08:00",
-        "last_flightNumber": "1158",
-        "last_link": "https://www.aviasales.com/search/LAX0912MNL1?t=UA17968068001796939400001250LAXHNLGUMMNL_edc0cf94aaa26b5c93e7e5db27f96461_26834&search_date=29112026&expected_price_uuid=01a2276d-77a1-8040-2fed-817f5335c85a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fP8-nh2ZAguyhdtV2bQE6w&expected_price_source=share&expected_price_currency=usd&expected_price=326",
-        "last_price": 326.0,
+        "avg_seen": 308.35,
+        "last_airline": "Cathay Pacific",
+        "last_departureDate": "2026-12-01T11:05:00-08:00",
+        "last_flightNumber": "885",
+        "last_link": "https://www.aviasales.com/search/LAX0112MNL1?t=CX17961231001796290800001835LAXHKGMNL_1e0dcc76fc6c92d99940445ad6095782_37787&search_date=01122026&expected_price_uuid=01a23086-9122-8040-a9ce-f28d434bd205&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=h3ikllB4uGLtLstKIV-2xA&expected_price_source=share&expected_price_currency=usd&expected_price=459",
+        "last_price": 459.0,
         "min_seen": 273.0,
         "samples": [
-          {
-            "airline": "PR",
-            "departureDate": "2027-03-25T23:05:00-07:00",
-            "flightNumber": "103",
-            "link": "https://www.aviasales.com/search/LAX2503MNL1?t=PR18060159001806125700000930LAXMNL_b6ee2dfa2aa32059e847107231c4c1af_22637&search_date=15112026&expected_price_uuid=01a1dd53-a848-8040-a03a-f1eea6cea421&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH0%7CR0%7CTBC1&itinerary_key=FTOymhRtDm1zzXaNHISyjw&expected_price_source=share&expected_price_currency=usd&expected_price=273",
-            "price": 273.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:14.037767+00:00"
-          },
           {
             "airline": "PR",
             "departureDate": "2027-03-25T23:05:00-07:00",
@@ -32158,11 +32308,20 @@
             "price": 326.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332502+00:00"
+          },
+          {
+            "airline": "Cathay Pacific",
+            "departureDate": "2026-12-01T11:05:00-08:00",
+            "flightNumber": "885",
+            "link": "https://www.aviasales.com/search/LAX0112MNL1?t=CX17961231001796290800001835LAXHKGMNL_1e0dcc76fc6c92d99940445ad6095782_37787&search_date=01122026&expected_price_uuid=01a23086-9122-8040-a9ce-f28d434bd205&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=h3ikllB4uGLtLstKIV-2xA&expected_price_source=share&expected_price_currency=usd&expected_price=459",
+            "price": 459.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:24.928780+00:00"
           }
         ]
       },
       "MOW": {
-        "avg_seen": 550.68,
+        "avg_seen": 550.65,
         "last_airline": "Lufthansa",
         "last_departureDate": "2027-04-18T15:05:00-07:00",
         "last_flightNumber": "3455",
@@ -32170,15 +32329,6 @@
         "last_price": 514.0,
         "min_seen": 507.0,
         "samples": [
-          {
-            "airline": "Lufthansa",
-            "departureDate": "2027-03-17T16:00:00-07:00",
-            "flightNumber": "8844",
-            "link": "https://www.aviasales.com/search/LAX1703MOW1?t=UA18052992001805412600001290LAXFRAISTSVO_a297ea6368765dced26726fd23cd0c1f_42699&search_date=16112026&expected_price_uuid=01a1e233-bf29-8040-2c16-79ebef82d93f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KdNtSvvB_tmH3Q3x7Zfljg&expected_price_source=share&expected_price_currency=usd&expected_price=516",
-            "price": 516.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:09.080069+00:00"
-          },
           {
             "airline": "Lufthansa",
             "departureDate": "2027-03-17T16:00:00-07:00",
@@ -32709,6 +32859,15 @@
             "price": 514.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:02.991263+00:00"
+          },
+          {
+            "airline": "Lufthansa",
+            "departureDate": "2027-04-18T15:05:00-07:00",
+            "flightNumber": "3455",
+            "link": "https://www.aviasales.com/search/LAX1804MOW1?t=UA18080607001808245200002475LAXFRAISTVKO_2d9de29aa1fa58a38604484194fa5083_42284&search_date=29112026&expected_price_uuid=01a2299f-aa84-8031-2f9b-3d35b6beb61f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=EfVXf9bUeqD2cN5R80SZnQ&expected_price_source=share&expected_price_currency=usd&expected_price=514",
+            "price": 514.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.903008+00:00"
           }
         ]
       },
@@ -32729,11 +32888,20 @@
             "price": 156.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332773+00:00"
+          },
+          {
+            "airline": "Sun Country Airlines",
+            "departureDate": "2027-04-27T13:34:00-07:00",
+            "flightNumber": "424",
+            "link": "https://www.aviasales.com/search/LAX2704MSP1?t=SY18088328401808852820000213LAXMSP_6dc36516860bb0b1d6f0a59958fb5ac1_12850&search_date=01122026&expected_price_uuid=01a22eea-c9a3-8031-2590-bc6b3e7ee901&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wu3o_sntmvMHE0YkCfgJhg&expected_price_source=share&expected_price_currency=usd&expected_price=156",
+            "price": 156.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784220+00:00"
           }
         ]
       },
       "NYC": {
-        "avg_seen": 143.23,
+        "avg_seen": 143.38,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-01-16T06:00:00-08:00",
         "last_flightNumber": "2564",
@@ -32741,15 +32909,6 @@
         "last_price": 145.0,
         "min_seen": 111.0,
         "samples": [
-          {
-            "airline": "American Airlines",
-            "departureDate": "2027-01-26T11:30:00-08:00",
-            "flightNumber": "032",
-            "link": "https://www.aviasales.com/search/LAX2601NYC1?t=AA18009630001800993420000327LAXJFK_27da6308db52d07c4f988fd42798e538_11220&search_date=10112026&expected_price_uuid=01a1c338-80de-8040-af69-6a188e62d3fc&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2y7J29RBpKoEKgoeGOk01A&expected_price_source=share&expected_price_currency=usd&expected_price=136",
-            "price": 136.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.473294+00:00"
-          },
           {
             "airline": "American Airlines",
             "departureDate": "2027-01-26T11:30:00-08:00",
@@ -33280,11 +33439,20 @@
             "price": 145.0,
             "returnDate": null,
             "ts": "2026-12-01T01:51:59.864918+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-01-16T06:00:00-08:00",
+            "flightNumber": "2564",
+            "link": "https://www.aviasales.com/search/LAX1601NYC1?t=F918000792001800129600000660LAXDFWLGA_42b9d960f45a6d30ef5a693b83a3fab3_11920&search_date=29112026&expected_price_uuid=01a22992-2775-8031-6d64-83535aae3e0e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PWX0jux91cr14h0iSE4Wkw&expected_price_source=share&expected_price_currency=usd&expected_price=145",
+            "price": 145.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.902868+00:00"
           }
         ]
       },
       "ORL": {
-        "avg_seen": 138.48,
+        "avg_seen": 138.04,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-15T07:00:00-08:00",
         "last_flightNumber": "1184",
@@ -33714,6 +33882,15 @@
             "price": 117.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332755+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-15T07:00:00-08:00",
+            "flightNumber": "1184",
+            "link": "https://www.aviasales.com/search/LAX1512ORL1?t=F917973180001797429660001681LAXLASDFWMCO_92ae4097e996085f143fc86f508f6c92_9662&search_date=30112026&expected_price_uuid=01a22a5e-ce7f-8040-a61e-a1c1eb42a5e1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=m-tmGL1G4ihBihqz3oLQXQ&expected_price_source=share&expected_price_currency=usd&expected_price=117",
+            "price": 117.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784203+00:00"
           }
         ]
       },
@@ -34269,7 +34446,7 @@
         ]
       },
       "PHX": {
-        "avg_seen": 116.55,
+        "avg_seen": 115.78,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-30T17:23:00-08:00",
         "last_flightNumber": "1720",
@@ -34277,15 +34454,6 @@
         "last_price": 62.0,
         "min_seen": 44.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-01-02T20:05:00-08:00",
-            "flightNumber": "3606",
-            "link": "https://www.aviasales.com/search/LAX0201PHX1?t=F917989203001798929540000094LAXPHX_eb338ded0ef4cc0cfa049f70de4678b9_8943&search_date=13112026&expected_price_uuid=01a1d378-af05-8040-a400-102402238768&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DBq4BxIXmcu42GcBQR39dw&expected_price_source=share&expected_price_currency=usd&expected_price=108",
-            "price": 108.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:14.037778+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2027-01-02T20:05:00-08:00",
@@ -34816,11 +34984,20 @@
             "price": 62.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332631+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-30T17:23:00-08:00",
+            "flightNumber": "1720",
+            "link": "https://www.aviasales.com/search/LAX3012PHX1?t=F917986513801798659900000082SNAPHX_6d7b36f967fd111a58a906b2c9486498_5140&search_date=30112026&expected_price_uuid=01a22ecb-7385-8031-2d86-cd8383c6729c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oNvMnqu8IlgSDqdZ7_f_7A&expected_price_source=share&expected_price_currency=usd&expected_price=62",
+            "price": 62.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:26.348582+00:00"
           }
         ]
       },
       "SAC": {
-        "avg_seen": 70.36,
+        "avg_seen": 73.53,
         "last_airline": "Southwest Airlines",
         "last_departureDate": "2026-12-30T12:30:00-08:00",
         "last_flightNumber": "2544",
@@ -34953,11 +35130,20 @@
             "price": 118.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332739+00:00"
+          },
+          {
+            "airline": "Southwest Airlines",
+            "departureDate": "2026-12-30T12:30:00-08:00",
+            "flightNumber": "2544",
+            "link": "https://www.aviasales.com/search/LAX3012SAC1?t=WN17986338001798638900000085LAXSMF_f3956a2479f64475f8e336870c30ecf1_9718&search_date=01122026&expected_price_uuid=01a22f33-8bb5-8040-a912-30205abf48a0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=udmdQTwYrw63UMFbZDyvKw&expected_price_source=share&expected_price_currency=usd&expected_price=118",
+            "price": 118.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784188+00:00"
           }
         ]
       },
       "SAL": {
-        "avg_seen": 277.2,
+        "avg_seen": 279.5,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2026-12-23T15:15:00-08:00",
         "last_flightNumber": "1756",
@@ -34965,15 +35151,6 @@
         "last_price": 294.0,
         "min_seen": 156.0,
         "samples": [
-          {
-            "airline": "American Airlines",
-            "departureDate": "2027-01-25T22:58:00-08:00",
-            "flightNumber": "1813",
-            "link": "https://www.aviasales.com/search/LAX2501SAL1?t=AA18009178801800968700000727LAXMIASAL_e0c87f7b09d99f30ebbe333b01beddff_12905&search_date=14112026&expected_price_uuid=01a1dac4-410a-8040-2386-7f93f816ce6f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pCAiGKA_w--N84EnzN2Z4Q&expected_price_source=share&expected_price_currency=usd&expected_price=156",
-            "price": 156.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.473321+00:00"
-          },
           {
             "airline": "American Airlines",
             "departureDate": "2027-01-25T22:58:00-08:00",
@@ -35504,27 +35681,27 @@
             "price": 294.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:01.937637+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-23T15:15:00-08:00",
+            "flightNumber": "1756",
+            "link": "https://www.aviasales.com/search/LAX2312SAL1?t=F917980389001798106160001001LAXIAHSAL_e4ce07d914087bda450cfb5273147f5f_24280&search_date=26112026&expected_price_uuid=01a216b7-8b23-8040-6099-433198746a6e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Yaabh-PuxIN0wquwG9vbkw&expected_price_source=share&expected_price_currency=usd&expected_price=294",
+            "price": 294.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.902956+00:00"
           }
         ]
       },
       "SEA": {
-        "avg_seen": 116.97,
-        "last_airline": "Frontier Airlines",
-        "last_departureDate": "2027-05-19T06:00:00-07:00",
-        "last_flightNumber": "1177",
-        "last_link": "https://www.aviasales.com/search/LAX1905SEA1?t=F918107064001810717380000183LAXSEA_401f9cd50b8af6ec8c4e1518907f95d8_6627&search_date=24112026&expected_price_uuid=01a20b56-501c-8040-a711-3bcf6e9ab2a4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uUES1p_oYJ2huPsvkGo_FQ&expected_price_source=share&expected_price_currency=usd&expected_price=81",
-        "last_price": 81.0,
+        "avg_seen": 117.48,
+        "last_airline": "Southwest Airlines",
+        "last_departureDate": "2027-01-18T09:10:00-08:00",
+        "last_flightNumber": "2562",
+        "last_link": "https://www.aviasales.com/search/LAX1801SEA1?t=WN18002634001800286800000390LAXSMFSEA_60e37414a9531869cca6d1298c7ac456_10620&search_date=26112026&expected_price_uuid=01a217ba-3fff-8040-ee64-af3ee9924d3d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7tO00FEDyRXD0kGKxhUcMQ&expected_price_source=share&expected_price_currency=usd&expected_price=129",
+        "last_price": 129.0,
         "min_seen": 79.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-02-24T06:00:00-08:00",
-            "flightNumber": "3156",
-            "link": "https://www.aviasales.com/search/LAX2402SEA1?t=F918034488001803482040000554LAXDENSEA_12667d4a41cd312b0b11a2f44fc372fc_8086&search_date=09112026&expected_price_uuid=01a1c29a-78cd-8040-65e6-debf9e47c931&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LBg5h54TMDd5JS663-XJlw&expected_price_source=share&expected_price_currency=usd&expected_price=98",
-            "price": 98.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:09.080082+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2027-02-24T06:00:00-08:00",
@@ -36055,11 +36232,20 @@
             "price": 81.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:02.991319+00:00"
+          },
+          {
+            "airline": "Southwest Airlines",
+            "departureDate": "2027-01-18T09:10:00-08:00",
+            "flightNumber": "2562",
+            "link": "https://www.aviasales.com/search/LAX1801SEA1?t=WN18002634001800286800000390LAXSMFSEA_60e37414a9531869cca6d1298c7ac456_10620&search_date=26112026&expected_price_uuid=01a217ba-3fff-8040-ee64-af3ee9924d3d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7tO00FEDyRXD0kGKxhUcMQ&expected_price_source=share&expected_price_currency=usd&expected_price=129",
+            "price": 129.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:22.902286+00:00"
           }
         ]
       },
       "SEL": {
-        "avg_seen": 405.56,
+        "avg_seen": 405.32,
         "last_airline": "Frontier Airlines",
         "last_departureDate": "2027-01-14T15:09:00-08:00",
         "last_flightNumber": "3307",
@@ -36228,27 +36414,27 @@
             "price": 401.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332666+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2027-01-14T15:09:00-08:00",
+            "flightNumber": "3307",
+            "link": "https://www.aviasales.com/search/LAX1401SEL1?t=YP17999393401800134400002231LAXSFOICN_e8c607df78df1dddd2fca1f5c98eabf6_32964&search_date=27112026&expected_price_uuid=01a21b0c-d4ad-8040-6c97-3d3276ac25da&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KWRXyPu6mF05X8lY_V3tiQ&expected_price_source=share&expected_price_currency=usd&expected_price=401",
+            "price": 401.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:27.784082+00:00"
           }
         ]
       },
       "SFO": {
-        "avg_seen": 55.17,
+        "avg_seen": 56.27,
         "last_airline": "Frontier Airlines",
-        "last_departureDate": "2027-01-21T09:27:00-08:00",
-        "last_flightNumber": "2857",
-        "last_link": "https://www.aviasales.com/search/LAX2101SFO1?t=F918005236201800529080000091LAXSFO_5eb59b9472395f31c8a1a35101356c18_3132&search_date=30112026&expected_price_uuid=01a22d1f-7d37-8040-287c-5bd7e4dc2141&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wlSA7jH4vhgwBUc17RzZLQ&expected_price_source=share&expected_price_currency=usd&expected_price=38",
-        "last_price": 38.0,
+        "last_departureDate": "2026-12-03T07:00:00-08:00",
+        "last_flightNumber": "1184",
+        "last_link": "https://www.aviasales.com/search/LAX0312SFO1?t=F917962812001796301360000336LAXLASSFO_96b1457e5b12cbb589c2fea5bf997317_12097&search_date=30112026&expected_price_uuid=01a22bd9-744c-8040-6075-25a470cb7905&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7KpgQqw5Y-_-l-jT387K7A&expected_price_source=share&expected_price_currency=usd&expected_price=146",
+        "last_price": 146.0,
         "min_seen": 37.0,
         "samples": [
-          {
-            "airline": "Frontier Airlines",
-            "departureDate": "2027-01-02T19:18:00-08:00",
-            "flightNumber": "3581",
-            "link": "https://www.aviasales.com/search/LAX0201SFO1?t=F917989174801798923660000103SNASFO_4ec6137ce5f574a6813567b41fb38452_6583&search_date=09112026&expected_price_uuid=01a1c0f3-9abd-8040-2b03-4099841ce13c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MGojkQ6E8DXNKsZKo1YNxQ&expected_price_source=share&expected_price_currency=usd&expected_price=80",
-            "price": 80.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:05.473309+00:00"
-          },
           {
             "airline": "Frontier Airlines",
             "departureDate": "2027-01-02T19:18:00-08:00",
@@ -36779,27 +36965,27 @@
             "price": 38.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:02.991283+00:00"
+          },
+          {
+            "airline": "Frontier Airlines",
+            "departureDate": "2026-12-03T07:00:00-08:00",
+            "flightNumber": "1184",
+            "link": "https://www.aviasales.com/search/LAX0312SFO1?t=F917962812001796301360000336LAXLASSFO_96b1457e5b12cbb589c2fea5bf997317_12097&search_date=30112026&expected_price_uuid=01a22bd9-744c-8040-6075-25a470cb7905&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7KpgQqw5Y-_-l-jT387K7A&expected_price_source=share&expected_price_currency=usd&expected_price=146",
+            "price": 146.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.903019+00:00"
           }
         ]
       },
       "SGN": {
-        "avg_seen": 330.47,
-        "last_airline": "PR",
-        "last_departureDate": "2026-12-31T11:10:00-08:00",
-        "last_flightNumber": "113",
-        "last_link": "https://www.aviasales.com/search/LAX3112SGN1?t=PR17987154001798879800001840LAXMNLSGN_f01c4f96f8b72380534d8c30a82da74a_33930&search_date=26112026&expected_price_uuid=01a216f5-6c04-8040-2084-22f72f685a40&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=TGIyf1E4x4qeLq12nAhr_w&expected_price_source=share&expected_price_currency=usd&expected_price=411",
-        "last_price": 411.0,
+        "avg_seen": 333.03,
+        "last_airline": "Cathay Pacific",
+        "last_departureDate": "2027-01-03T11:05:00-08:00",
+        "last_flightNumber": "885",
+        "last_link": "https://www.aviasales.com/search/LAX0301SGN1?t=CX17989743001799109000001345LAXHKGSGN_710170354c26875009255a6f18df12ae_38954&search_date=01122026&expected_price_uuid=01a2306f-6fb1-8040-ac29-30a81e958dfe&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=13fIwR8A4lcsPbwyDxLjQQ&expected_price_source=share&expected_price_currency=usd&expected_price=473",
+        "last_price": 473.0,
         "min_seen": 263.0,
         "samples": [
-          {
-            "airline": "3U",
-            "departureDate": "2026-11-17T21:30:00-08:00",
-            "flightNumber": "3838",
-            "link": "https://www.aviasales.com/search/LAX1711SGN1?t=3U17949510001795130100002085LAXTFUSGN_16b90b33a3b78d161bd9b0a4a60a09a9_26423&search_date=15112026&expected_price_uuid=01a1dd8f-13ab-8040-a1c1-15af64c3d162&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=SO2D5NFMyz8-2Xd3rPwJjA&expected_price_source=share&expected_price_currency=usd&expected_price=319",
-            "price": 319.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:15.123327+00:00"
-          },
           {
             "airline": "3U",
             "departureDate": "2026-11-17T21:30:00-08:00",
@@ -37330,6 +37516,15 @@
             "price": 411.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:04.332549+00:00"
+          },
+          {
+            "airline": "Cathay Pacific",
+            "departureDate": "2027-01-03T11:05:00-08:00",
+            "flightNumber": "885",
+            "link": "https://www.aviasales.com/search/LAX0301SGN1?t=CX17989743001799109000001345LAXHKGSGN_710170354c26875009255a6f18df12ae_38954&search_date=01122026&expected_price_uuid=01a2306f-6fb1-8040-ac29-30a81e958dfe&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=13fIwR8A4lcsPbwyDxLjQQ&expected_price_source=share&expected_price_currency=usd&expected_price=473",
+            "price": 473.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:24.928808+00:00"
           }
         ]
       },
@@ -37633,23 +37828,14 @@
         ]
       },
       "TYO": {
-        "avg_seen": 311.85,
-        "last_airline": "ZG",
-        "last_departureDate": "2027-02-26T09:40:00-08:00",
-        "last_flightNumber": "023",
-        "last_link": "https://www.aviasales.com/search/LAX2602TYO1?t=ZG18036348001803738300000705LAXNRT_6d3fd8522ec46ce58204e8cfc83d8986_29646&search_date=30112026&expected_price_uuid=01a22d09-8160-8040-6231-095d4eb3215d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AjzGipzLkp6_SdaRawyNPg&expected_price_source=share&expected_price_currency=usd&expected_price=360",
-        "last_price": 360.0,
+        "avg_seen": 312.97,
+        "last_airline": "PR",
+        "last_departureDate": "2027-04-08T23:00:00-07:00",
+        "last_flightNumber": "103",
+        "last_link": "https://www.aviasales.com/search/LAX0804TYO1?t=PR18072252001807362000001320LAXMNLNRT_d34a10c3e1baa9159d8b1ef361c6af3d_30324&search_date=30112026&expected_price_uuid=01a229c5-09d1-8040-abd7-6c8c61b1a00e&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=1SPEwJTQZpz5sHirSYFWLw&expected_price_source=share&expected_price_currency=usd&expected_price=368",
+        "last_price": 368.0,
         "min_seen": 290.0,
         "samples": [
-          {
-            "airline": "YP",
-            "departureDate": "2027-02-26T09:50:00-08:00",
-            "flightNumber": "102",
-            "link": "https://www.aviasales.com/search/LAX2602TYO1?t=YP18036354001803813600001950LAXICNNRT_5c21fe80f50ce4088ff15fd44766a7c1_24910&search_date=12112026&expected_price_uuid=01a1d060-2f8a-8040-2e49-5354b69ebaba&static_fare_key=TY%7CP1%7CH0%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=lDeZ75CsDUtbnfXyoaqS-g&expected_price_source=share&expected_price_currency=usd&expected_price=301",
-            "price": 301.0,
-            "returnDate": null,
-            "ts": "2026-11-16T08:51:10.299578+00:00"
-          },
           {
             "airline": "YP",
             "departureDate": "2027-02-26T09:50:00-08:00",
@@ -38180,15 +38366,24 @@
             "price": 360.0,
             "returnDate": null,
             "ts": "2026-12-01T01:52:01.937656+00:00"
+          },
+          {
+            "airline": "PR",
+            "departureDate": "2027-04-08T23:00:00-07:00",
+            "flightNumber": "103",
+            "link": "https://www.aviasales.com/search/LAX0804TYO1?t=PR18072252001807362000001320LAXMNLNRT_d34a10c3e1baa9159d8b1ef361c6af3d_30324&search_date=30112026&expected_price_uuid=01a229c5-09d1-8040-abd7-6c8c61b1a00e&static_fare_key=TY%7CP1%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=1SPEwJTQZpz5sHirSYFWLw&expected_price_source=share&expected_price_currency=usd&expected_price=368",
+            "price": 368.0,
+            "returnDate": null,
+            "ts": "2026-12-01T08:32:21.902970+00:00"
           }
         ]
       }
     }
   },
-  "last_checked": "2026-12-01T01:52:04.332842+00:00",
+  "last_checked": "2026-12-01T08:32:27.784306+00:00",
   "routes": {
     "BNA-LAX": {
-      "avg_seen": 268.38,
+      "avg_seen": 267.67,
       "last_airline": "American Airlines",
       "last_departureDate": "2027-01-05T17:53:00-06:00",
       "last_flightNumber": "3883",
@@ -38197,15 +38392,6 @@
       "last_returnDate": "2027-01-22T11:00:00-08:00",
       "min_seen": 228.0,
       "samples": [
-        {
-          "airline": "JetBlue",
-          "departureDate": "2027-02-02T14:25:00-06:00",
-          "flightNumber": "2582",
-          "link": "https://www.aviasales.com/search/BNA0202LAX08021?t=B618015783001801608540000624BNAFLLLAX18020664001802096220000377LAXDENBNA_569afd1b4f78cf8c3bf3d6ac2132a1cf_23927&search_date=11112026&expected_price_uuid=01a1cc9b-8a3a-8040-2d63-901a2ff5a6d6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=o8pklTFAkFdQqbJKF2R1HA&expected_price_source=share&expected_price_currency=usd&expected_price=288",
-          "price": 288.0,
-          "returnDate": "2027-02-08T06:00:00-08:00",
-          "ts": "2026-11-16T08:51:05.049552+00:00"
-        },
         {
           "airline": "JetBlue",
           "departureDate": "2027-02-02T14:25:00-06:00",
@@ -38736,11 +38922,20 @@
           "price": 245.0,
           "returnDate": "2027-01-22T11:00:00-08:00",
           "ts": "2026-12-01T01:51:54.345130+00:00"
+        },
+        {
+          "airline": "American Airlines",
+          "departureDate": "2027-01-05T17:53:00-06:00",
+          "flightNumber": "3883",
+          "link": "https://www.aviasales.com/search/BNA0501LAX22011?t=AA17991715801799181480000285BNALAX18006156001800637620000247LAXBNA_570f9105184a7d3ee15d24bc3f300c39_20180&search_date=30112026&expected_price_uuid=01a22d75-a2b1-8040-2b1d-81f5909f8f60&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mIlde44iEhq-t-sQdfpIUw&expected_price_source=share&expected_price_currency=usd&expected_price=245",
+          "price": 245.0,
+          "returnDate": "2027-01-22T11:00:00-08:00",
+          "ts": "2026-12-01T08:32:15.560901+00:00"
         }
       ]
     },
     "LAX-BNA": {
-      "avg_seen": 317.75,
+      "avg_seen": 316.8,
       "last_airline": "Frontier Airlines",
       "last_departureDate": "2026-12-02T16:25:00-08:00",
       "last_flightNumber": "2342",
@@ -38749,15 +38944,6 @@
       "last_returnDate": "2026-12-09T13:19:00-06:00",
       "min_seen": 257.0,
       "samples": [
-        {
-          "airline": "Frontier Airlines",
-          "departureDate": "2027-01-07T06:00:00-08:00",
-          "flightNumber": "3156",
-          "link": "https://www.aviasales.com/search/LAX0701BNA10011?t=F917993016001799331240000374LAXDENBNA17995937401799666280001329BNADENLAX_65164baaf0be12fcd5394f7d77abe80b_28572&search_date=13112026&expected_price_uuid=01a1d5f5-86bc-8040-2faa-4ec97ade934f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cU7MgP_9N_JjaTx6poSMgQ&expected_price_source=share&expected_price_currency=usd&expected_price=346",
-          "price": 346.0,
-          "returnDate": "2027-01-10T15:09:00-06:00",
-          "ts": "2026-11-13T18:06:24.246725+00:00"
-        },
         {
           "airline": "Frontier Airlines",
           "departureDate": "2027-01-07T06:00:00-08:00",
@@ -39288,6 +39474,15 @@
           "price": 289.0,
           "returnDate": "2026-12-09T13:19:00-06:00",
           "ts": "2026-12-01T01:51:54.501893+00:00"
+        },
+        {
+          "airline": "Frontier Airlines",
+          "departureDate": "2026-12-02T16:25:00-08:00",
+          "flightNumber": "2342",
+          "link": "https://www.aviasales.com/search/LAX0212BNA09121?t=F917962287001796300940001084LAXDENBNA17968223401796899800001411BNADENLAX_e84580729ea335bcb318ce89417f04df_23736&search_date=28112026&expected_price_uuid=01a220f2-31ec-8040-2206-eb551cf0623f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1op2h49Tb2bEXE3VrwnINg&expected_price_source=share&expected_price_currency=usd&expected_price=289",
+          "price": 289.0,
+          "returnDate": "2026-12-09T13:19:00-06:00",
+          "ts": "2026-12-01T08:32:15.777394+00:00"
         }
       ]
     }
