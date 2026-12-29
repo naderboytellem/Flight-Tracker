@@ -102,11 +102,11 @@
   <div class="header-row">
     <div>
       <h1>&#9992;&#65039; Flight Price Tracker</h1>
-      <div class="sub">Last checked: Dec 29, 2026 06:59 UTC &middot; fares from Travelpayouts/Aviasales, verify before booking</div>
+      <div class="sub">Last checked: Dec 29, 2026 19:54 UTC &middot; fares from Travelpayouts/Aviasales, verify before booking</div>
     </div>
     <nav><button type="button" class="manage-toggle" id="btn-toggle-manage" onclick="ftToggleManage()">&#9881;&#65039; Manage</button></nav>
   </div>
-  <div class="stat-row"><div class="stat-tile"><div class="stat-label">Cheapest tracked route</div><div class="stat-value">$399</div></div><div class="stat-tile"><div class="stat-label">Cheapest anywhere fare</div><div class="stat-value">$17</div></div><div class="stat-tile"><div class="stat-label">Deals alerted so far</div><div class="stat-value">200</div></div></div>
+  <div class="stat-row"><div class="stat-tile"><div class="stat-label">Cheapest tracked route</div><div class="stat-value">$399</div></div><div class="stat-tile"><div class="stat-label">Cheapest anywhere fare</div><div class="stat-value">$32</div></div><div class="stat-tile"><div class="stat-label">Deals alerted so far</div><div class="stat-value">200</div></div></div>
 </header>
 
 
@@ -665,14 +665,14 @@ window.addEventListener("DOMContentLoaded", () => {
       <div class="dates">Departs 2027-06-02 &middot; returns 2027-06-05</div>
       <div class="stats">
         <span>Lowest seen <b>$233</b></span>
-        <span>Average <b>$299</b></span>
+        <span>Average <b>$301</b></span>
       </div>
       
       <div class="chart-wrap"><canvas id="chart-BNA-LAX"></canvas></div>
       <script>
         new Chart(document.getElementById("chart-BNA-LAX"), {
           type: "line",
-          data: { labels: ["2026-12-08", "2026-12-08", "2026-12-09", "2026-12-09", "2026-12-09", "2026-12-09", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-16", "2026-12-17", "2026-12-17", "2026-12-17", "2026-12-18", "2026-12-18", "2026-12-18", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-21", "2026-12-21", "2026-12-22", "2026-12-22", "2026-12-22", "2026-12-23", "2026-12-23", "2026-12-23", "2026-12-24", "2026-12-24", "2026-12-24", "2026-12-25", "2026-12-25", "2026-12-25", "2026-12-26", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-28", "2026-12-29"], datasets: [{ data: [301.0, 301.0, 483.0, 483.0, 483.0, 288.0, 302.0, 302.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 488.0, 488.0, 488.0, 323.0, 323.0, 323.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 442.0, 442.0, 442.0, 442.0], borderColor: "#3987e5", backgroundColor: "rgba(57,135,229,0.15)", fill: true, tension: 0.3, pointRadius: 0, borderWidth: 2 }] },
+          data: { labels: ["2026-12-08", "2026-12-09", "2026-12-09", "2026-12-09", "2026-12-09", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-16", "2026-12-17", "2026-12-17", "2026-12-17", "2026-12-18", "2026-12-18", "2026-12-18", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-21", "2026-12-21", "2026-12-22", "2026-12-22", "2026-12-22", "2026-12-23", "2026-12-23", "2026-12-23", "2026-12-24", "2026-12-24", "2026-12-24", "2026-12-25", "2026-12-25", "2026-12-25", "2026-12-26", "2026-12-26", "2026-12-27", "2026-12-28", "2026-12-28", "2026-12-29", "2026-12-29"], datasets: [{ data: [301.0, 483.0, 483.0, 483.0, 288.0, 302.0, 302.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 283.0, 488.0, 488.0, 488.0, 323.0, 323.0, 323.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 233.0, 442.0, 442.0, 442.0, 442.0, 442.0], borderColor: "#3987e5", backgroundColor: "rgba(57,135,229,0.15)", fill: true, tension: 0.3, pointRadius: 0, borderWidth: 2 }] },
           options: { plugins: { legend: { display: false } }, scales: { x: { display: false }, y: { display: false } }, responsive: true, maintainAspectRatio: false }
         });
       </script>
@@ -688,14 +688,14 @@ window.addEventListener("DOMContentLoaded", () => {
       <div class="dates">Departs 2027-04-02 &middot; returns 2027-04-05</div>
       <div class="stats">
         <span>Lowest seen <b>$238</b></span>
-        <span>Average <b>$287</b></span>
+        <span>Average <b>$290</b></span>
       </div>
       
       <div class="chart-wrap"><canvas id="chart-LAX-BNA"></canvas></div>
       <script>
         new Chart(document.getElementById("chart-LAX-BNA"), {
           type: "line",
-          data: { labels: ["2026-12-09", "2026-12-09", "2026-12-09", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-16", "2026-12-17", "2026-12-17", "2026-12-17", "2026-12-18", "2026-12-18", "2026-12-18", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-21", "2026-12-21", "2026-12-22", "2026-12-22", "2026-12-22", "2026-12-23", "2026-12-23", "2026-12-23", "2026-12-24", "2026-12-24", "2026-12-24", "2026-12-25", "2026-12-25", "2026-12-25", "2026-12-26", "2026-12-26", "2026-12-26", "2026-12-27", "2026-12-27", "2026-12-27", "2026-12-28", "2026-12-28", "2026-12-29"], datasets: [{ data: [238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 404.0, 404.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 466.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0], borderColor: "#3987e5", backgroundColor: "rgba(57,135,229,0.15)", fill: true, tension: 0.3, pointRadius: 0, borderWidth: 2 }] },
+          data: { labels: ["2026-12-09", "2026-12-09", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-10", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-11", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-12", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-13", "2026-12-14", "2026-12-15", "2026-12-16", "2026-12-16", "2026-12-17", "2026-12-17", "2026-12-17", "2026-12-18", "2026-12-18", "2026-12-18", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-19", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-20", "2026-12-21", "2026-12-21", "2026-12-22", "2026-12-22", "2026-12-22", "2026-12-23", "2026-12-23", "2026-12-23", "2026-12-24", "2026-12-24", "2026-12-24", "2026-12-25", "2026-12-25", "2026-12-25", "2026-12-26", "2026-12-26", "2026-12-26", "2026-12-27", "2026-12-27", "2026-12-27", "2026-12-28", "2026-12-28", "2026-12-29", "2026-12-29"], datasets: [{ data: [238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 238.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 250.0, 404.0, 404.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 246.0, 466.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0, 399.0], borderColor: "#3987e5", backgroundColor: "rgba(57,135,229,0.15)", fill: true, tension: 0.3, pointRadius: 0, borderWidth: 2 }] },
           options: { plugins: { legend: { display: false } }, scales: { x: { display: false }, y: { display: false } }, responsive: true, maintainAspectRatio: false }
         });
       </script>
@@ -710,7 +710,7 @@ window.addEventListener("DOMContentLoaded", () => {
     
     <div class="filter-bar">
       <input type="text" id="ft-dest-search" placeholder="Search destination (e.g. MIA, Miami)" oninput="ftApplyFilters()">
-      <div class="pill-row"><button type="button" class="airline-pill" data-airline="9X" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d95926"></span>9X</button><button type="button" class="airline-pill" data-airline="ANA" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>ANA</button><button type="button" class="airline-pill" data-airline="AT" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>AT</button><button type="button" class="airline-pill" data-airline="Aeromexico" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Aeromexico</button><button type="button" class="airline-pill" data-airline="Air Canada" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Air Canada</button><button type="button" class="airline-pill" data-airline="Air New Zealand" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>Air New Zealand</button><button type="button" class="airline-pill" data-airline="Alaska Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Alaska Airlines</button><button type="button" class="airline-pill" data-airline="Allegiant Air" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>Allegiant Air</button><button type="button" class="airline-pill" data-airline="American Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#e66767"></span>American Airlines</button><button type="button" class="airline-pill" data-airline="Avianca" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#c98500"></span>Avianca</button><button type="button" class="airline-pill" data-airline="CZ" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>CZ</button><button type="button" class="airline-pill" data-airline="Frontier Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>Frontier Airlines</button><button type="button" class="airline-pill" data-airline="JetBlue" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#c98500"></span>JetBlue</button><button type="button" class="airline-pill" data-airline="KLM" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>KLM</button><button type="button" class="airline-pill" data-airline="Korean Air" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Korean Air</button><button type="button" class="airline-pill" data-airline="Lufthansa" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#9085e9"></span>Lufthansa</button><button type="button" class="airline-pill" data-airline="N3" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d95926"></span>N3</button><button type="button" class="airline-pill" data-airline="PD" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>PD</button><button type="button" class="airline-pill" data-airline="Singapore Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#e66767"></span>Singapore Airlines</button><button type="button" class="airline-pill" data-airline="Southwest Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>Southwest Airlines</button><button type="button" class="airline-pill" data-airline="Sun Country Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d95926"></span>Sun Country Airlines</button><button type="button" class="airline-pill" data-airline="TAP Air Portugal" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#e66767"></span>TAP Air Portugal</button><button type="button" class="airline-pill" data-airline="United Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>United Airlines</button><button type="button" class="airline-pill" data-airline="Volaris" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>Volaris</button></div>
+      <div class="pill-row"><button type="button" class="airline-pill" data-airline="9X" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d95926"></span>9X</button><button type="button" class="airline-pill" data-airline="ANA" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>ANA</button><button type="button" class="airline-pill" data-airline="AT" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>AT</button><button type="button" class="airline-pill" data-airline="Aeromexico" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Aeromexico</button><button type="button" class="airline-pill" data-airline="Air Canada" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Air Canada</button><button type="button" class="airline-pill" data-airline="Air New Zealand" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>Air New Zealand</button><button type="button" class="airline-pill" data-airline="Alaska Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Alaska Airlines</button><button type="button" class="airline-pill" data-airline="Allegiant Air" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>Allegiant Air</button><button type="button" class="airline-pill" data-airline="American Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#e66767"></span>American Airlines</button><button type="button" class="airline-pill" data-airline="Avianca" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#c98500"></span>Avianca</button><button type="button" class="airline-pill" data-airline="Frontier Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>Frontier Airlines</button><button type="button" class="airline-pill" data-airline="JetBlue" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#c98500"></span>JetBlue</button><button type="button" class="airline-pill" data-airline="KLM" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>KLM</button><button type="button" class="airline-pill" data-airline="Korean Air" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>Korean Air</button><button type="button" class="airline-pill" data-airline="Lufthansa" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#9085e9"></span>Lufthansa</button><button type="button" class="airline-pill" data-airline="N3" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d95926"></span>N3</button><button type="button" class="airline-pill" data-airline="PD" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d55181"></span>PD</button><button type="button" class="airline-pill" data-airline="PR" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#199e70"></span>PR</button><button type="button" class="airline-pill" data-airline="Singapore Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#e66767"></span>Singapore Airlines</button><button type="button" class="airline-pill" data-airline="Southwest Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#008300"></span>Southwest Airlines</button><button type="button" class="airline-pill" data-airline="Sun Country Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#d95926"></span>Sun Country Airlines</button><button type="button" class="airline-pill" data-airline="TAP Air Portugal" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#e66767"></span>TAP Air Portugal</button><button type="button" class="airline-pill" data-airline="United Airlines" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>United Airlines</button><button type="button" class="airline-pill" data-airline="Volaris" onclick="this.classList.toggle('active'); ftApplyFilters();"><span class="dot" style="background:#3987e5"></span>Volaris</button></div>
       <button type="button" class="filter-clear" onclick="ftClearFilters()">Clear filters</button>
     </div>
     
@@ -718,12 +718,26 @@ window.addEventListener("DOMContentLoaded", () => {
     <div class="origin-group">
       <h3>From Nashville</h3>
       <div class="grid">
+        <div class="card small" data-origin="BNA" data-dest="FLL" data-airline="Allegiant Air">
+          <div class="card-head">
+            <div class="route">Nashville <span class="arrow">&rarr;</span> FLL</div>
+            <div class="price">$48</div>
+          </div>
+          <div class="card-tags"><span class="badge best">&#11088; Best price here</span><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#008300"></span>Allegiant Air &middot; #307</span></div>
+          <div class="dates">Departs 2027-02-18</div>
+          <div class="stats">
+            <span>Lowest <b>$48</b></span>
+            <span>Avg <b>$134</b></span>
+          </div>
+          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/BNA1802FLL1?t=G418029310001802942880000138BNAFLL_830bb88095d7d980ce6ffa3b5ee20f86_3941&amp;search_date=28122026&amp;expected_price_uuid=01a2baaa-5c9a-8040-676b-1ea4e15f440b&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=KSo1Gabp_1YfxhbY92H2PA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=48" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
+        </div>
+        
         <div class="card small" data-origin="BNA" data-dest="FSD" data-airline="Allegiant Air">
           <div class="card-head">
             <div class="route">Nashville <span class="arrow">&rarr;</span> FSD</div>
             <div class="price">$49</div>
           </div>
-          <div class="card-tags"><span class="badge best">&#11088; Best price here</span><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#008300"></span>Allegiant Air &middot; #308</span></div>
+          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#008300"></span>Allegiant Air &middot; #308</span></div>
           <div class="dates">Departs 2027-02-26</div>
           <div class="stats">
             <span>Lowest <b>$49</b></span>
@@ -741,7 +755,7 @@ window.addEventListener("DOMContentLoaded", () => {
           <div class="dates">Departs 2027-03-18</div>
           <div class="stats">
             <span>Lowest <b>$63</b></span>
-            <span>Avg <b>$125</b></span>
+            <span>Avg <b>$123</b></span>
           </div>
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/BNA1803ATL1?t=F918053814601805413920000481BNADFWATL_e0031475ca813b98beaa01bce4c0f282_5158&amp;search_date=24122026&amp;expected_price_uuid=01a2a7e0-7617-8030-2e8c-c923d880db8e&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=fEUTPffZoh6rUUVFLQs1OA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=63" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
@@ -755,7 +769,7 @@ window.addEventListener("DOMContentLoaded", () => {
           <div class="dates">Departs 2027-01-25</div>
           <div class="stats">
             <span>Lowest <b>$71</b></span>
-            <span>Avg <b>$161</b></span>
+            <span>Avg <b>$160</b></span>
           </div>
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/BNA2501HOU1?t=F918009117001800966840000919BNAMCOIAH_1a6f1413438b5a27d634e075bbe7adaf_5806&amp;search_date=27122026&amp;expected_price_uuid=01a2b57f-443a-8040-299e-7300835065a3&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=D4UkE5LsL78eswWvQYLO5Q&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=71" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
@@ -769,7 +783,7 @@ window.addEventListener("DOMContentLoaded", () => {
           <div class="dates">Departs 2027-01-28</div>
           <div class="stats">
             <span>Lowest <b>$72</b></span>
-            <span>Avg <b>$151</b></span>
+            <span>Avg <b>$149</b></span>
           </div>
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/BNA2801CLE1?t=F918011304001801178940000749BNAFLLCLE_6b21c0fab5de73fa092971555b0e48b8_5921&amp;search_date=29122026&amp;expected_price_uuid=01a2c034-1a95-8040-235e-840aca36fe17&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=Xhjeathv_lHcEGnlvnCQmw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=72" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
@@ -783,7 +797,7 @@ window.addEventListener("DOMContentLoaded", () => {
           <div class="dates">Departs 2027-01-28</div>
           <div class="stats">
             <span>Lowest <b>$77</b></span>
-            <span>Avg <b>$144</b></span>
+            <span>Avg <b>$143</b></span>
           </div>
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/BNA2801DTT1?t=F918011304001801214340001339BNAFLLDTW_c23296d92c3a1744ce1e02fa88a5bc7d_6332&amp;search_date=29122026&amp;expected_price_uuid=01a2c074-da9e-8040-a296-ad93e681bc09&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=DF-J05gXkd6DTtAr3SzaJA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=77" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
@@ -815,20 +829,6 @@ window.addEventListener("DOMContentLoaded", () => {
           </div>
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/BNA2101CHI1?t=F918005256001800579300000895BNAFLLORD_67229079b405c33932587caa10c27d72_6661&amp;search_date=29122026&amp;expected_price_uuid=01a2c033-2d8a-8040-a4ec-71a4da231dde&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=46tXecPmJbFiDYkGUdWH1Q&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=81" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
-        
-        <div class="card small" data-origin="BNA" data-dest="IND" data-airline="Frontier Airlines">
-          <div class="card-head">
-            <div class="route">Nashville <span class="arrow">&rarr;</span> IND</div>
-            <div class="price">$87</div>
-          </div>
-          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #2586</span></div>
-          <div class="dates">Departs 2026-12-01</div>
-          <div class="stats">
-            <span>Lowest <b>$87</b></span>
-            <span>Avg <b>$87</b></span>
-          </div>
-          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/BNA0112IND1?t=F917961364201796206080001101BNAMCOIND_e70c6f9563c081645f268e288e6b7d96_7141&amp;search_date=21112026&amp;expected_price_uuid=01a1ff5e-f2b7-8030-600e-618ef6ec86f0&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=Vl___6zlIEx8FXy855rLtA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=87" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
-        </div>
         </div>
       <div class="more-note">+69 more scanned from Nashville - <a href="#" onclick="ftOpenManage('dest-input'); return false;">narrow this down to specific destinations</a> to see them all.</div>
     </div>
@@ -836,26 +836,12 @@ window.addEventListener("DOMContentLoaded", () => {
     <div class="origin-group">
       <h3>From Los Angeles</h3>
       <div class="grid">
-        <div class="card small" data-origin="LAX" data-dest="SFO" data-airline="Frontier Airlines">
-          <div class="card-head">
-            <div class="route">Los Angeles <span class="arrow">&rarr;</span> SFO</div>
-            <div class="price">$17</div>
-          </div>
-          <div class="card-tags"><span class="badge best">&#11088; Best price here</span><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #2857</span></div>
-          <div class="dates">Departs 2027-02-10</div>
-          <div class="stats">
-            <span>Lowest <b>$17</b></span>
-            <span>Avg <b>$41</b></span>
-          </div>
-          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX1002SFO1?t=F918022660801802271480000090LAXSFO_85050459b064e3be63405952af90b83e_1391&amp;search_date=27122026&amp;expected_price_uuid=01a2b854-dcb2-8031-6cb9-abb2cc544728&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=eUAfHgwuF4vE7JrhNj2tSQ&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=17" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
-        </div>
-        
         <div class="card small" data-origin="LAX" data-dest="LAS" data-airline="Frontier Airlines">
           <div class="card-head">
             <div class="route">Los Angeles <span class="arrow">&rarr;</span> LAS</div>
             <div class="price">$32</div>
           </div>
-          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #3292</span></div>
+          <div class="card-tags"><span class="badge best">&#11088; Best price here</span><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #3292</span></div>
           <div class="dates">Departs 2027-01-30</div>
           <div class="stats">
             <span>Lowest <b>$20</b></span>
@@ -864,18 +850,18 @@ window.addEventListener("DOMContentLoaded", () => {
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX3001LAS1?t=F918013081801801312740000076LAXLAS_3724473e62a1f64ca5db959e032f5f11_2625&amp;search_date=24122026&amp;expected_price_uuid=01a2a87a-c8ff-8040-2f86-344351a9cd6c&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=vtvfzsQ2sbuLmQnGAIiPUQ&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=32" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
         
-        <div class="card small" data-origin="LAX" data-dest="DEN" data-airline="Frontier Airlines">
+        <div class="card small" data-origin="LAX" data-dest="SFO" data-airline="Frontier Airlines">
           <div class="card-head">
-            <div class="route">Los Angeles <span class="arrow">&rarr;</span> DEN</div>
-            <div class="price">$39</div>
+            <div class="route">Los Angeles <span class="arrow">&rarr;</span> SFO</div>
+            <div class="price">$36</div>
           </div>
-          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #3156</span></div>
-          <div class="dates">Departs 2027-02-09</div>
+          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #4593</span></div>
+          <div class="dates">Departs 2027-03-05</div>
           <div class="stats">
-            <span>Lowest <b>$34</b></span>
-            <span>Avg <b>$101</b></span>
+            <span>Lowest <b>$17</b></span>
+            <span>Avg <b>$39</b></span>
           </div>
-          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX0902DEN1?t=F918021528001802165400000150LAXDEN_e0e87da0532b2b0bbdd0832d2dfefdc6_3198&amp;search_date=28122026&amp;expected_price_uuid=01a2befa-a289-8040-ab93-47c1ef8c90b5&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=iMXUWpyUNCQIKbXT5x12aw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=39" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
+          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX0503SFO1?t=F918042763201804282020000095LAXSFO_20d288a9464659e1f76f3a41ec47c530_2944&amp;search_date=27122026&amp;expected_price_uuid=01a2b856-2ce5-8030-a69d-a1a730ddd729&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=EYhFVhFI16Cz4BSt0e0hYw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=36" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
         
         <div class="card small" data-origin="LAX" data-dest="PHX" data-airline="Frontier Airlines">
@@ -892,20 +878,6 @@ window.addEventListener("DOMContentLoaded", () => {
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX1501PHX1?t=F918000153601800024600000094LAXPHX_90e8c518be020ac6a18c63229f599fba_4082&amp;search_date=17122026&amp;expected_price_uuid=01a28483-53c1-8030-2a22-ad3284e8d29b&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=6jGCb-6HLwuHQUfdktoDBQ&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=49" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
         
-        <div class="card small" data-origin="LAX" data-dest="CHI" data-airline="Frontier Airlines">
-          <div class="card-head">
-            <div class="route">Los Angeles <span class="arrow">&rarr;</span> CHI</div>
-            <div class="price">$57</div>
-          </div>
-          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #2446</span></div>
-          <div class="dates">Departs 2027-03-03</div>
-          <div class="stats">
-            <span>Lowest <b>$57</b></span>
-            <span>Avg <b>$96</b></span>
-          </div>
-          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX0303CHI1?t=F918041178601804140000000249LAXORD_edf2dd933be198c1b4f0a5f211e6f103_4674&amp;search_date=28122026&amp;expected_price_uuid=01a2bbcf-3838-8040-a43b-9a096a883445&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=G1_jqYcR_2HJWQYVrtcyJA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=57" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
-        </div>
-        
         <div class="card small" data-origin="LAX" data-dest="SAC" data-airline="Frontier Airlines">
           <div class="card-head">
             <div class="route">Los Angeles <span class="arrow">&rarr;</span> SAC</div>
@@ -915,7 +887,7 @@ window.addEventListener("DOMContentLoaded", () => {
           <div class="dates">Departs 2027-01-08</div>
           <div class="stats">
             <span>Lowest <b>$51</b></span>
-            <span>Avg <b>$94</b></span>
+            <span>Avg <b>$93</b></span>
           </div>
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX0801SAC1?t=F917993960401799402460000107LAXSMF_053f7f92de68399e0bf5ae04938daafa_5081&amp;search_date=29122026&amp;expected_price_uuid=01a2bf83-93c8-8040-27b2-cd0b6d3ea30e&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=EoZr1zQSGFlHRVi5AQZmDw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=62" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
@@ -947,6 +919,34 @@ window.addEventListener("DOMContentLoaded", () => {
           </div>
           <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX1501ATL1?t=F918000539401800146040001355LAXLASDFWATL_0312cb696e27b4b64410bd3be9c0b31f_7193&amp;search_date=23122026&amp;expected_price_uuid=01a2a098-476f-8040-a4b5-323e740c5df6&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=tQf32dXTr1FaQSif9yRcAw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=87" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
         </div>
+        
+        <div class="card small" data-origin="LAX" data-dest="DEN" data-airline="Frontier Airlines">
+          <div class="card-head">
+            <div class="route">Los Angeles <span class="arrow">&rarr;</span> DEN</div>
+            <div class="price">$94</div>
+          </div>
+          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #3156</span></div>
+          <div class="dates">Departs 2027-01-05</div>
+          <div class="stats">
+            <span>Lowest <b>$34</b></span>
+            <span>Avg <b>$102</b></span>
+          </div>
+          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX0501DEN1?t=F917991288001799141460000151LAXDEN_60a53a76b41380d290255b54cc6d00ad_7681&amp;search_date=29122026&amp;expected_price_uuid=01a2c1c3-1abe-8040-a96a-a5b912952a22&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=Po54alshBQ36Btlkm-Vgvw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=94" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
+        </div>
+        
+        <div class="card small" data-origin="LAX" data-dest="MIA" data-airline="Frontier Airlines">
+          <div class="card-head">
+            <div class="route">Los Angeles <span class="arrow">&rarr;</span> MIA</div>
+            <div class="price">$101</div>
+          </div>
+          <div class="card-tags"><span class="badge good">&#128293; At/under $150 target</span><span class="airline-chip"><span class="dot" style="background:#3987e5"></span>Frontier Airlines &middot; #4548</span></div>
+          <div class="dates">Departs 2027-02-27</div>
+          <div class="stats">
+            <span>Lowest <b>$82</b></span>
+            <span>Avg <b>$138</b></span>
+          </div>
+          <div class="card-foot"><a class="book-btn" href="https://www.aviasales.com/search/LAX2702MIA1?t=F918037360201803775080000471LAXATLMIA_4c2165438f3c8f1f5cdc58b905d27b32_8316&amp;search_date=22122026&amp;expected_price_uuid=01a2a02f-be88-8031-654f-d5c072891789&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=cGAfDEEwijCH3P_6v8sUiw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=101" target="_blank" rel="noopener noreferrer">Book / view fare &rarr;</a></div>
+        </div>
         </div>
       <div class="more-note">+35 more scanned from Los Angeles - <a href="#" onclick="ftOpenManage('dest-input'); return false;">narrow this down to specific destinations</a> to see them all.</div>
     </div>
@@ -960,7 +960,15 @@ window.addEventListener("DOMContentLoaded", () => {
     <table>
       <thead><tr><th>When</th><th>Alert</th><th>Price</th><th>Reason</th><th>Link</th></tr></thead>
       <tbody>
-        <tr><td>Dec 29, 2026 06:59 UTC</td><td>BNA-TPA</td><td class='num'>$97</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2701TPA1?t=WN18010620001801072200000110BNATPA_16a4ddb684ac00a38be6c581eb1d7b0e_7960&amp;search_date=28122026&amp;expected_price_uuid=01a2be80-67b7-8040-2df3-f3646628da3a&amp;static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=MKeCO5XFPoBizLJhTSigHw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=97" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+        <tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-SWF</td><td class='num'>$141</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2001SWF1?t=G418004542001800531300001225BNAFLLSWF_8895859889fda0684ca2346b13f67ce5_11529&amp;search_date=27122026&amp;expected_price_uuid=01a2b893-d226-8040-29f5-ec3c7d69f88b&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=ME8C9cYkKyzvx2xnBhApfw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=141" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-ONT</td><td class='num'>$128</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501ONT1?t=F918008897401800958020001258BNADENDFWLASONT_2ef1d8d13591d3b267f187ed57148a62_10499&amp;search_date=29122026&amp;expected_price_uuid=01a2c06d-f7a2-8040-6856-f5ae88ae4e7c&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=H8An9nftqAeWvqvVUs7rSw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=128" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-GSP</td><td class='num'>$126</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501GSP1?t=WN18008934001800900900000065BNAGSP_7d6d430e45b8c079ba3c393f348ddca1_10303&amp;search_date=27122026&amp;expected_price_uuid=01a2b599-ffcf-8040-aec6-9cb780cca15e&amp;static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=L42kGl_wohujl2EIYpuhQw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=126" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-YTO</td><td class='num'>$115</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA1009YTO1?t=AC18205932001820615580000313BNAYULYYZ_0398469e486edb9de99478aadae36426_9367&amp;search_date=27122026&amp;expected_price_uuid=01a2b6b7-5b21-8030-685f-b1431b4545a6&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=Key7OWwAavJYsKW-7ILx4Q&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=115" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-BOS</td><td class='num'>$105</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2001BOS1?t=F918004491001800522600001165BNAMCOBOS_ff3afc3a6527b25d4e175debac3355f9_8552&amp;search_date=27122026&amp;expected_price_uuid=01a2b595-7923-8040-6a10-6380f709e7b4&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=yuE1m-RQ3l_kqC_IzfEe1Q&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=105" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-JAX</td><td class='num'>$100</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2801JAX1?t=G418011304001801208400001240BNAFLLJAX_e1eba4554b4309c8f320ae931e71f490_8223&amp;search_date=29122026&amp;expected_price_uuid=01a2c052-93ba-8040-a94d-a98ebd78a6a2&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=ei00H3PIjhB8Dq3V6MCNGg&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=100" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-DTT</td><td class='num'>$77</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2801DTT1?t=F918011304001801214340001339BNAFLLDTW_c23296d92c3a1744ce1e02fa88a5bc7d_6332&amp;search_date=29122026&amp;expected_price_uuid=01a2c074-da9e-8040-a296-ad93e681bc09&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=DF-J05gXkd6DTtAr3SzaJA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=77" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 19:54 UTC</td><td>BNA-ATL</td><td class='num'>$63</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA1803ATL1?t=F918053814601805413920000481BNADFWATL_e0031475ca813b98beaa01bce4c0f282_5158&amp;search_date=24122026&amp;expected_price_uuid=01a2a7e0-7617-8030-2e8c-c923d880db8e&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=fEUTPffZoh6rUUVFLQs1OA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=63" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
+<tr><td>Dec 29, 2026 06:59 UTC</td><td>BNA-TPA</td><td class='num'>$97</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2701TPA1?t=WN18010620001801072200000110BNATPA_16a4ddb684ac00a38be6c581eb1d7b0e_7960&amp;search_date=28122026&amp;expected_price_uuid=01a2be80-67b7-8040-2df3-f3646628da3a&amp;static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=MKeCO5XFPoBizLJhTSigHw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=97" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
 <tr><td>Dec 29, 2026 06:59 UTC</td><td>BNA-CLE</td><td class='num'>$72</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2801CLE1?t=F918011304001801178940000749BNAFLLCLE_6b21c0fab5de73fa092971555b0e48b8_5921&amp;search_date=29122026&amp;expected_price_uuid=01a2c034-1a95-8040-235e-840aca36fe17&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=Xhjeathv_lHcEGnlvnCQmw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=72" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
 <tr><td>Dec 29, 2026 06:59 UTC</td><td>BNA-HOU</td><td class='num'>$71</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501HOU1?t=F918009117001800966840000919BNAMCOIAH_1a6f1413438b5a27d634e075bbe7adaf_5806&amp;search_date=27122026&amp;expected_price_uuid=01a2b57f-443a-8040-299e-7300835065a3&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=D4UkE5LsL78eswWvQYLO5Q&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=71" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
 <tr><td>Dec 29, 2026 06:59 UTC</td><td>BNA-SJU</td><td class='num'>$103</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA0401SJU1?t=AA17990577601799105580000677BNAMIASJU_1f96c01a2e70c5760e3030b8e085e927_8427&amp;search_date=27122026&amp;expected_price_uuid=01a2b635-0db0-8030-e990-ebd3fbbb9b37&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=2ISlvNnx5XiBUZth1dik8g&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=103" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
@@ -977,14 +985,6 @@ window.addEventListener("DOMContentLoaded", () => {
 <tr><td>Dec 28, 2026 22:22 UTC</td><td>BNA-NYC</td><td class='num'>$99</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2001NYC1?t=F918004491001800478740000434BNAMCOLGA_c3fba850e4f0de4a2d8f382250dfa1e4_8095&amp;search_date=27122026&amp;expected_price_uuid=01a2b893-d226-8040-29f5-ec3c7d69f88b&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=s2Ht_aLmZtObilwuJ2bJ4w&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=99" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
 <tr><td>Dec 28, 2026 22:22 UTC</td><td>BNA-DFW</td><td class='num'>$135</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA0301DFW1?t=AA17990043601799012700000139BNADFW_e38b8710fe65fcb071da76d4642b8fbb_11166&amp;search_date=22122026&amp;expected_price_uuid=01a29e28-29de-8040-619f-d276d648271f&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=7i-hk4-jWpth_iPhJ-imbg&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=135" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
 <tr><td>Dec 28, 2026 06:16 UTC</td><td>LAX-NYC</td><td class='num'>$134</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/LAX3103NYC1?t=F918065118001806621300001645LAXDENDFWMCOLGA_c8341a53de3355ab4045b5f2cf7c39fb_10962&amp;search_date=26122026&amp;expected_price_uuid=01a2b3dc-8ff4-8031-2b97-74363d70c67c&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=yB80j_UIIWNl3GYBB6N8LA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=134" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 28, 2026 06:16 UTC</td><td>BNA-EYW</td><td class='num'>$184</td><td>a new low vs. the $264.0 previously seen</td><td><a href="https://www.aviasales.com/search/BNA3012EYW1?t=G417986630201798712280000761BNASFBEYW_7f6990a7df926fe1ca17b691ccfc9580_15052&amp;search_date=26122026&amp;expected_price_uuid=01a2affc-12bd-8040-64fd-f19b5d26aab6&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=yPAjPd8yqjkxiPR5JxBfvw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=184" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 28, 2026 06:16 UTC</td><td>BNA-SWF</td><td class='num'>$141</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2001SWF1?t=G418004542001800531300001225BNAFLLSWF_8895859889fda0684ca2346b13f67ce5_11529&amp;search_date=27122026&amp;expected_price_uuid=01a2b893-d226-8040-29f5-ec3c7d69f88b&amp;static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=ME8C9cYkKyzvx2xnBhApfw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=141" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 28, 2026 06:16 UTC</td><td>BNA-ONT</td><td class='num'>$128</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501ONT1?t=F918008897401800958020001258BNADENDFWLASONT_2ef1d8d13591d3b267f187ed57148a62_10440&amp;search_date=27122026&amp;expected_price_uuid=01a2b579-8fa3-8040-a3c1-72b208872f53&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=H8An9nftqAeWvqvVUs7rSw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=128" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 28, 2026 06:16 UTC</td><td>BNA-GSP</td><td class='num'>$126</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501GSP1?t=WN18008934001800900900000065BNAGSP_7d6d430e45b8c079ba3c393f348ddca1_10303&amp;search_date=27122026&amp;expected_price_uuid=01a2b599-ffcf-8040-aec6-9cb780cca15e&amp;static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=L42kGl_wohujl2EIYpuhQw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=126" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 28, 2026 06:16 UTC</td><td>BNA-HOU</td><td class='num'>$71</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501HOU1?t=F918009117001800966840000919BNAMCOIAH_1a6f1413438b5a27d634e075bbe7adaf_5806&amp;search_date=27122026&amp;expected_price_uuid=01a2b57f-443a-8040-299e-7300835065a3&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=D4UkE5LsL78eswWvQYLO5Q&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=71" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 28, 2026 06:16 UTC</td><td>BNA-LAX</td><td class='num'>$109</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501LAX1?t=F918008910001801034280002508BNASFBMCODFWLASLAX_1c55a8e5f3bed94c8b5cbc5faabf1d1c_8913&amp;search_date=27122026&amp;expected_price_uuid=01a2b579-8fa3-8040-a3c1-72b208872f53&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=-4IMUfRNE7XkvMocryAw3g&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=109" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 28, 2026 06:16 UTC</td><td>BNA-CMH</td><td class='num'>$100</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/BNA2501CMH1?t=F918009024001800965280000988BNAFLLCMH_89c198ce7fcb3fe6c0549a99335f3025_8177&amp;search_date=27122026&amp;expected_price_uuid=01a2b574-e498-8040-255e-60a5cc0fcd05&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=fuhd3vm5vmvKu9PAZ3LBkA&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=100" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
-<tr><td>Dec 27, 2026 22:11 UTC</td><td>LAX-GUA</td><td class='num'>$145</td><td>at/under your $150 anywhere target</td><td><a href="https://www.aviasales.com/search/LAX0503GUA1?t=AV18042885001804357500001030LAXSALGUA_9f20113921ea21be383e78ee7062bd2e_11887&amp;search_date=25122026&amp;expected_price_uuid=01a2ab33-aba7-8040-61b4-847afa92d453&amp;static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&amp;itinerary_key=m3rb--H-NkNUCkf_58hfWw&amp;expected_price_source=share&amp;expected_price_currency=usd&amp;expected_price=145" target="_blank" rel="noopener noreferrer">view &rarr;</a></td></tr>
       </tbody>
     </table>
     </div>
